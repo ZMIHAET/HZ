@@ -33,7 +33,7 @@ async function connect(role, token, cookie) {
       assert(!JSON.stringify(state).includes('"deck"'));
     }
   });
-  s.on("token", (v) => (s.token = v));
+  s.on("token", (v) => (s.token = s.auth.token = v));
   s.do = async (op, data = {}, fail = false) => {
     const err = await s
       .timeout(3000)
@@ -127,9 +127,39 @@ async function test() {
   await h.do("undo");
   assert(!h.st.duel.running);
   assert.deepEqual(h.st.score, [0, 0]);
+  assert(h.st.players.every((p) => p.count === 0));
   await h.do("resume");
   await h.do("correct");
   assert.equal(h.st.result.winner, 1);
+  const counts = (state) => Object.fromEntries(state.players.map((p) => [p.id, p.count]));
+  const expected = Object.fromEntries(ps.map((p, index) => [
+    p.st.me, [0, 1, 3].includes(index) ? 1 : 0,
+  ]));
+  assert.deepEqual(counts(h.st), expected);
+  await h.do("select", { i: 2 });
+  const pair = [ps[0], ps[5]];
+  for (const [t, p] of pair.entries()) await h.do("pick", { t, id: p.st.me });
+  await h.do("start");
+  assert.deepEqual(counts(h.st), expected);
+  for (const p of pair) {
+    const playerId = p.st.me;
+    const offline = once(h, "state");
+    const restored = once(p, "state");
+    p.io.reconnectionDelay(50).reconnection(true);
+    p.io.engine.close();
+    const [disconnected] = await offline;
+    assert(!disconnected.players.find((x) => x.id === playerId).online);
+    assert.deepEqual(counts(disconnected), expected);
+    const [connected] = await restored;
+    p.io.reconnection(false);
+    assert.equal(connected.me, playerId);
+    assert.deepEqual(counts(connected), expected);
+    assert.deepEqual(connected.picks, pair.map((x) => x.st.me));
+  }
+  while (h.st.duel) await h.do("pass");
+  for (const p of pair) expected[p.st.me]++;
+  assert.deepEqual(counts(h.st), expected);
+  console.log("Automatic reconnect with unequal personal counts OK");
   console.log(
     "Ban, timers, pass, substitution, reconnect, exhaustion, scoring, undo OK",
   );

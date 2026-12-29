@@ -16,9 +16,12 @@ let state,
   busy = false;
 const socket = io({
   transports: ["websocket"],
-  auth: { role, token: localStorage.hzToken },
+  auth: { role, token: P ? sessionStorage.hzToken || localStorage.hzToken : undefined },
 });
-socket.on("token", (v) => (localStorage.hzToken = socket.auth.token = v));
+socket.on("token", (token) => {
+  if (token || localStorage.hzToken === socket.auth.token) localStorage.hzToken = token;
+  sessionStorage.hzToken = socket.auth.token = token;
+});
 socket.on("pairCode", (code) => {
   if (mode === "qr" && $("#pairCode"))
     $("#pairCode").textContent = "Код " + code + " • действует 2 минуты";
@@ -34,6 +37,7 @@ socket.on("disconnect", (reason) => {
   $("#network").textContent = "Связь потеряна • Подключаемся…";
 });
 socket.on("state", (s) => {
+  if (P && s.me && socket.auth.token) sessionStorage.hzToken = socket.auth.token;
   const linkedChanged = state?.adminLinked !== s.adminLinked;
   if (s.duel) banMode = false;
   if (s.duel && ["editor", "field"].includes(mode)) modal.close();

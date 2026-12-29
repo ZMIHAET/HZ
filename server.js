@@ -10,7 +10,7 @@ const port = Number(process.env.PORT || 3210),
 fs.mkdirSync(dir, { recursive: true });
 const uid = () => crypto.randomBytes(18).toString("hex"),
   names =
-    "Флаги|Кино|Рэперы|Спорт|Города|Мультфильмы|Бренды|Животные|Игры|Еда|Сериалы|Аббревиатуры|Автомобили|Звёзды|Искусство|Природа|Технологии|Аниме|Космос|Новый год".split(
+    "Флаги|Кино|Рэперы|Спорт|Города|Мультфильмы|Бренды|Животные|Игры|Еда|Сериалы|Аббревиатуры|Автомобили|Звёзды|Профессии|Природа|Технологии|Аниме|Космос|Новый год".split(
       "|",
     );
 function demo() {
@@ -136,6 +136,17 @@ function categoryName(value, except = -1) {
     "Такое название уже есть в библиотеке",
   );
   return name;
+}
+// Прежние сохранения уже включают незавершённую дуэль в счётчики.
+for (const snapshot of [S.g, S.undo]) {
+  const duel = snapshot?.duel;
+  if (!duel || duel.participants) continue;
+  duel.participants = [...new Set([...(duel.used || []), ...snapshot.picks].filter(Boolean))];
+  for (const id of duel.participants) {
+    if (snapshot.counts[id] > 1) snapshot.counts[id]--;
+    else delete snapshot.counts[id];
+  }
+  delete duel.used;
 }
 let g = S.g;
 if (g.duel) g.duel.running = false;
@@ -313,6 +324,9 @@ function sync(write = true) {
 function finish(reason) {
   const d = g.duel,
     winner = require("./winner")(d.left);
+  for (const id of d.participants) {
+    g.counts[id] = (g.counts[id] || 0) + 1;
+  }
   if (winner !== null) g.score[winner]++;
   g.result = {
     reason,
@@ -453,9 +467,6 @@ function act(s, { op, i, id, t, value, version, bytes, previousAnswer }) {
     io.emit("restarted");
   } else if (op === "cancel") {
     check(d);
-    for (const participant of d.used) {
-      if (--g.counts[participant] === 0) delete g.counts[participant];
-    }
     g.duel = null;
     g.selected = null;
     g.picks = [null, null];
@@ -479,10 +490,7 @@ function act(s, { op, i, id, t, value, version, bytes, previousAnswer }) {
       );
       remember();
       g.picks[t] = id;
-      if (!d.used.includes(id)) {
-        d.used.push(id);
-        g.counts[id] = (g.counts[id] || 0) + 1;
-      }
+      if (!d.participants.includes(id)) d.participants.push(id);
     } else {
       check(d.running && ["pass", "correct"].includes(op));
       freeze();
@@ -574,10 +582,9 @@ function act(s, { op, i, id, t, value, version, bytes, previousAnswer }) {
       left: [60000, 60000],
       turn: g.played.length % 2,
       running: true,
-      used: g.picks.slice(),
+      participants: g.picks.slice(),
     };
     stamp = performance.now();
-    for (let x of g.picks) g.counts[x] = (g.counts[x] || 0) + 1;
   } else {
     check(Number.isInteger(i) && c && !g.played.includes(i));
     if (op === "ban" || op === "select") check(S.board.includes(i));

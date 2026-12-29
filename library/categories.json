@@ -1781,10 +1781,9 @@
         "source": "https://commons.wikimedia.org/wiki/File:2020_Toyota_GR_Supra_%28United_States%29.png"
       },
       {
-        "id": "fb581420811c79fd6ff837b3be325a52af60.jpg",
+        "id": "5360b2a66d495100148aca2ce73fc72b246a.jpg",
         "answer": "Nissan",
-        "hash": "401dc6d745b5aa154e05ebb03c735b4f1893fa35aa3256bf554dd0bf99be7715",
-        "source": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_%28R35%29_coupe_01.jpg"
+        "hash": "18fa65f8979806fecc182ec8f36a564f99923999d6acb25df315a764ef8c431f"
       },
       {
         "id": "ccc55d02e5313bbc2edfbc59cbd16742a379.jpg",
@@ -1793,14 +1792,13 @@
         "source": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg"
       },
       {
-        "id": "e27ddd8eb130f920e5db72611e3b5f3b0b6b.jpg",
+        "id": "605c887873caa8d15b82327b72f6ac1efa3e.jpg",
         "answer": "Porsche",
-        "hash": "e4fcdfb4b8d0484076d94d8514e224c0372c8b0e0461311f230c491fc83fac38",
-        "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg"
+        "hash": "7d930f90ea3997eb3df2b2fa21ea1e8958c3500e28adbb6d644138d17f7fd30c"
       },
       {
         "id": "7b7899d4b438b8b31183ffc6f593329c342b.jpg",
-        "answer": "Ford",
+        "answer": "Ford/Мустанг",
         "hash": "2f8ec598eb17abd7dff6f37b30535bc8af388fb3adc418d1f453ce472825d209",
         "source": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg"
       },
@@ -1889,10 +1887,9 @@
         "hash": "bd9ad1769c271d1dfd5bec6a5ba0517a1f976f8cecab0e62e87699428e855000"
       },
       {
-        "answer": "Альфа Ромео / Alfa Romeo",
-        "source": "https://commons.wikimedia.org/wiki/File:Alfa_952_26.06.19_JM_%281%29_%28cropped%29.jpg",
-        "id": "19c164e50c3a1d1564b59f043a75a4d56a83.jpg",
-        "hash": "613b14985f80b2162c795320de3212adadbd7664f9900c7ac28484caedd93a63"
+        "id": "0676129b1a3f22dedac9a07990a593eeed59.jpg",
+        "answer": "Hyundai",
+        "hash": "f406c165a52bcb7ad74648075502884d1147217ab2a0ac666d22a2af1ee50c9d"
       },
       {
         "answer": "Dodge",
@@ -2062,163 +2059,163 @@
     ]
   },
   {
-    "name": "Искусство",
+    "name": "Профессии",
     "cards": [
       {
-        "id": "40929c1e3daf32ab5018b3be50fdc475c029.jpg",
-        "answer": "Мона Лиза",
-        "hash": "7d77d4787dec309eeae5fa7e42f38fb4c78aa2ac1c8bea4f64a51d86ccec95b4",
-        "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg"
+        "id": "22e8dbff0753bf778cf2748a09351127051f.jpg",
+        "answer": "Пожарный",
+        "hash": "a98b730f66e6b3d630aa4cd9e1233b9862084e5f72dc98d8d1a0453e87ee1867",
+        "source": "https://commons.wikimedia.org/wiki/File:FiremenFightBurningBarn.jpg"
       },
       {
-        "id": "597db677669b7811b8e0aa4696b68790ff40.jpg",
-        "answer": "Звёздная ночь",
-        "hash": "724d7a5ff0a46e4b7a7a7137ae85ab85dbd3f6813d026022c823dd8780474fd9",
-        "source": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg"
+        "id": "e8bc5fead7009d96a6d87bb066ad8db4f16e.jpg",
+        "answer": "Сварщик",
+        "hash": "e90769838fc6132d1d3a4110b6f17fba15c59d96349e6bd4b5becb62a0b6cf63",
+        "source": "https://commons.wikimedia.org/wiki/File:AlfredPalmerwelder1.jpg"
       },
       {
-        "id": "0548692b1bbd84e7fb2880be52468402bff9.jpg",
-        "answer": "Крик",
-        "hash": "978d758ae1945fd3af336520bf1462c4dfcefe17da4897fdc110bcc213caefed",
-        "source": "https://commons.wikimedia.org/wiki/File:Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg"
+        "id": "0f5a394833d5ba6541d792fc52ec8079557a.jpg",
+        "answer": "Пекарь",
+        "hash": "721e8753feec8bffb72bd9c73b56d4033236d535531a14b3fae3a6ca55fcc568",
+        "source": "https://commons.wikimedia.org/wiki/File:USS_John_C._Stennis_baker.jpg"
       },
       {
-        "id": "0466d6dfcae85baa3b4cea33ff4f46a12aab.jpg",
-        "answer": "Девушка с жемчужной серёжкой",
-        "hash": "3c3f72424be7f7617f3b36221fb60e2450c0d1eaeb69f4747f452d2f6a9472e7",
-        "source": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg"
+        "id": "67233af88cc13d8e74cb6503f19389c2e9b1.jpg",
+        "answer": "Стоматолог",
+        "hash": "30cd9565878b019a86bad0bc80aee2b4835881952fe627dfe4e38dff839da70f",
+        "source": "https://commons.wikimedia.org/wiki/File:US_Navy_030124-N-1328C-510_Navy_dentist_treats_patients_aboard_ship.jpg"
       },
       {
-        "id": "b306902b504537666395c2c67c08409eb370.jpg",
-        "answer": "Чёрный квадрат",
-        "hash": "f3882f7bc6fd5197141346793137859fc7ffa67e29e4ed4deda6adbd8cd9800e",
-        "source": "https://commons.wikimedia.org/wiki/File:Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg"
+        "id": "44496ebc7c29036dd29e159312d1dae3761e.jpg",
+        "answer": "Хирург",
+        "hash": "40321f6597a70ee0406bd73fc23d84cf016313938bf08e9adddbc779b0a5908c",
+        "source": "https://commons.wikimedia.org/wiki/File:Cardiac_surgery_operating_room.jpg"
       },
       {
-        "id": "9890cfb932c2969204d8f54940a499485f54.jpg",
-        "answer": "Утро в сосновом лесу",
-        "hash": "1c2d630cb1cae1a75d3d0ca8afe96e3c7798f24f97939e3f91da6326fa61c8dd",
-        "source": "https://commons.wikimedia.org/wiki/File:Utro_v_sosnovom_lesu.jpg"
+        "id": "d041fb6d7a33288ddadcec58a5eb45d53679.jpg",
+        "answer": "Парикмахер / Барбер",
+        "hash": "69156c507f89b50b25980343e17f2c5593c4397f1b094785cb4a679da13fdb0d",
+        "source": "https://commons.wikimedia.org/wiki/File:Iranian_barber.jpg"
       },
       {
-        "id": "52e7fda8e93b2417ee212bee712c3d4f5874.jpg",
-        "answer": "Девятый вал",
-        "hash": "7758fb9699f7216d8d8b266d233f4ae3bdc3799d4cc1e78807533c1a82c29ea7",
-        "source": "https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg"
+        "id": "5beb5bbdee47356d43af6640111cc414a9d7.jpg",
+        "answer": "Стеклодув",
+        "hash": "7851eb3cea986d9a9e7b803427afad1f793a0f3c09f9d5f0a32739f8b3c678d4",
+        "source": "https://commons.wikimedia.org/wiki/File:Glass_bubble.jpg"
       },
       {
-        "id": "dbe9f1a88c5b528145aaea1b969606518421.jpg",
-        "answer": "Бурлаки на Волге",
-        "hash": "55daf6152c3da5b0db020e2bc7b6e3d380d55d847aea01e938ade8c6615702c6",
-        "source": "https://commons.wikimedia.org/wiki/File:Ilia_Efimovich_Repin_%281844-1930%29_-_Volga_Boatmen_%281870-1873%29.jpg"
+        "id": "a25cbbc381094f9c2a28d41806673528197c.jpg",
+        "answer": "Пчеловод / Пасечник",
+        "hash": "b7b74d2cf8e73d6e08550de3486770ae1ec891d297cd85d5526d997b1d241e02",
+        "source": "https://commons.wikimedia.org/wiki/File:Beekeeper_keeping_bees.jpg"
       },
       {
-        "id": "f42954a219870f56eb27e459e389fc941043.jpg",
-        "answer": "Девочка с персиками",
-        "hash": "e8378f76fdaf47c58768bd163099a525978e02ed8c8380d725b0ff813bf7b0a1",
-        "source": "https://commons.wikimedia.org/wiki/File:Walentin_Alexandrowitsch_Serow_Girl_with_Peaches.jpg"
+        "id": "15c470127c9991c7ae20732a56f77e7899b8.jpg",
+        "answer": "Маляр",
+        "hash": "2f19e01ae26a7f1bda227b6e63483d1c3a4421ee65b630e60f60860a20b7a89e",
+        "source": "https://commons.wikimedia.org/wiki/File:House_painters_in_Capri_%28cropped%29.jpg"
       },
       {
-        "id": "7121e1f1b299ffcae2ef8a418de2269c4b79.jpg",
-        "answer": "Грачи прилетели",
-        "hash": "be376807802dfff6ebcb45fba998a28e7e8c55b64b2163b8ce13174cdf63300e",
-        "source": "https://commons.wikimedia.org/wiki/File:RooksBackOfSavrasov.jpg"
+        "id": "f01739e6d3955e2953ade4e6ac83e08fc37d.jpg",
+        "answer": "Строитель",
+        "hash": "e0fe82685ee50dcb5e1d1bd586d0f957f73c6c51ead9bcca2f9d225c095556ae",
+        "source": "https://commons.wikimedia.org/wiki/File:Kuben_murer.jpg"
       },
       {
-        "id": "00d2d4add5089d484a63d01bf81a2d6a348f.jpg",
-        "answer": "Неизвестная",
-        "hash": "91c2dd165c770e5894a2f38e691590e535631f1f403a95a0d385e564bd806c98",
-        "source": "https://commons.wikimedia.org/wiki/File:Kramskoy_Portrait_of_a_Woman.jpg"
+        "id": "da41ff50dd8cf0b044d14cb187ef73bfe941.jpg",
+        "answer": "Сантехник",
+        "hash": "693dc8bb93f82bfcae75a97f29043eb1d85ada186f627f3617a9f518f6f2aeae",
+        "source": "https://commons.wikimedia.org/wiki/File:Plumber_at_work.jpg"
       },
       {
-        "id": "4e188e771ab9177232b33015ffba9cd138fd.jpg",
-        "answer": "Последний день Помпеи",
-        "hash": "8f3fce78d6a2422cbdde9b483f13addeaba8de17126b4047fb18a694f7d62534",
-        "source": "https://commons.wikimedia.org/wiki/File:Karl_Brullov_-_The_Last_Day_of_Pompeii_-_Google_Art_Project.jpg"
+        "id": "64af52e25fda5d77942db873ae0d31efd901.jpg",
+        "answer": "Автомеханик / Шиномонтажник",
+        "hash": "fc096d84e3be55e31be413ca30c7656c717e908ac4aedfbc0fd519e35c6459af",
+        "source": "https://commons.wikimedia.org/wiki/File:2008-04-17_1989_Saab_900_Turbo_getting_new_tyres.jpg"
       },
       {
-        "id": "1cda8625924471e8dbd12e5f6a8781038fb7.jpg",
-        "answer": "Большая волна в Канагаве",
-        "hash": "64727705163cbc44e3155e2852b1aa2f0b025e0ac585ef211b068b57eb95b23c",
-        "source": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
+        "id": "213d08a1815d0dc92bfe1e4e9fc82b5e15fb.jpg",
+        "answer": "Фотограф",
+        "hash": "aebc4bb991e8a90f624939317e6160a2410642a4c94676e7a82d1c5e8065d9dd",
+        "source": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_Photographer.jpg"
       },
       {
-        "id": "f93ebeb8103d228b7d333650db7c96519367.jpg",
-        "answer": "Тайная вечеря",
-        "hash": "0fafbe6498549d18728ecbacc12028023cad8553b00834d5077fd1961133f2d2",
-        "source": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
+        "id": "68585cdab017704c379714a9e20e1b2b242d.jpg",
+        "answer": "Пилот / Лётчик",
+        "hash": "c981cc6d3a7631a7f7525e4915d204d925f61754040fd2bfef1cee6b9d3a0917",
+        "source": "https://commons.wikimedia.org/wiki/File:Lt_Mike_Hunter_1.jpg"
       },
       {
-        "id": "0d3a56aa85eefe5947e4db07a4208b12ea91.jpg",
-        "answer": "Поцелуй",
-        "hash": "33eeb124b79e8e635263b5588a37299fff29f8ce1cafb994dc37bbca21c43cf4",
-        "source": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+        "id": "01a68da1dee0ccc8daee3a32ea6f5b6fed34.jpg",
+        "answer": "Космонавт / Астронавт",
+        "hash": "11ce54100c5c24a446450c994368ebb9e61b98714edd9f9638bfcabf334eddd7",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon%2C_AS11-40-5903.jpg"
       },
       {
-        "id": "00c4e430512ce633828aa5693bbe018a51fb.jpg",
-        "answer": "Медный всадник",
-        "hash": "dd620716c008a8a3cf7731672b5b0c9c2dbbed8fc487773ba403c87a2db9852a",
-        "source": "https://commons.wikimedia.org/wiki/File:Bronze_Horseman.jpg"
+        "id": "cbe3cafad17e495f806c70ccb4c4dab668f2.jpg",
+        "answer": "Судья",
+        "hash": "118c4bea19b92b5faf3f8a653010ac669ce81a4aa8dcaa9e57444b0e69460562",
+        "source": "https://commons.wikimedia.org/wiki/File:ICJ-CJI_hearing_1.jpg"
       },
       {
-        "id": "0c5b966ae4a08fd346928308ac4f592ce965.jpg",
-        "answer": "Родина-мать зовёт!",
-        "hash": "cf6c0d295391f23d300c1b62d1b19add3c2357d962f55d511ccb884519b70a97",
-        "source": "https://commons.wikimedia.org/wiki/File:Berlin_Treptow_Ehrenmal_07.jpg"
+        "id": "c5716388fc3be33fc714c4e0896cabc63442.jpg",
+        "answer": "Бариста",
+        "hash": "2e7a28bdddda8e660f8117eb087b84d675a278aef2055c573b58a1f2bbe9080c",
+        "source": "https://commons.wikimedia.org/wiki/File:Gwilym_Davies.jpg"
       },
       {
-        "id": "461b726a0d7e253cbcb32ab710dff4669644.jpg",
-        "answer": "Американская готика",
-        "hash": "4577a7ac36750e04da9f2b3bd0ac53c8837259c888dc5d4e0bda202629aeebc0",
-        "source": "https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_%281930%29.jpg"
+        "id": "763421c125997865f3b0ec6cc3d0d12f6a91.jpg",
+        "answer": "Шахтёр",
+        "hash": "30480f43f3afcfb036ec851b327f8dd33fe16048069676695c79af415d728e2a",
+        "source": "https://commons.wikimedia.org/wiki/File:Trepca_Miners_%2824876825%29.jpeg"
       },
       {
-        "id": "e85fe7dcc77d292046f05c273d81653fa20a.jpg",
-        "answer": "Ночной дозор",
-        "hash": "1bc5a21ec7c5b8bf23a2bd2bf7e3836de2a8206150edf2613c5b263ead374e7d",
-        "source": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg"
+        "id": "3967d51a4c5babe868067bfec26975035e5c.jpg",
+        "answer": "Археолог",
+        "hash": "021943380b9a881926fa43e9de15ddf299bae43e19e6990aac91e6b87c531eea",
+        "source": "https://commons.wikimedia.org/wiki/File:Dolina-Pano-3_%28cropped%29.jpg"
       },
       {
-        "id": "aedfd92d493a5f43cb95d659a15ac0fe4878.jpg",
-        "answer": "Алёнушка",
-        "hash": "fb4efdfb422c6c99912169637e4db89bc3d61b2b3aab11a55ba5b0d534617bf6",
-        "source": "https://commons.wikimedia.org/wiki/File:Viktor_Vasnetsov_-_%D0%90%D0%BB%D0%B5%D0%BD%D1%83%D1%88%D0%BA%D0%B0_-_Google_Art_Project.jpg"
+        "id": "902c9afb761c524fe3f3a8bf667cd058f429.jpg",
+        "answer": "Геодезист",
+        "hash": "ffa0c648a9a2c7891833869a96248ee615210fe305b97ac6e5611c5b9bcdb9e5",
+        "source": "https://commons.wikimedia.org/wiki/File:-BLMcareers_%2821678771368%29_crop.jpg"
       },
       {
-        "answer": "Золотая осень",
-        "source": "https://commons.wikimedia.org/wiki/File:Levitan_Zolotaya_Osen.jpg",
-        "id": "327d190c5de285b5e7f0a5e1a8e06262a48f.jpg",
-        "hash": "fe6d685cb028d4446ea00181721d4ab8d70289ef56f8fd6d5e40e0a05f7d86c0"
+        "id": "e66d290eeeb6556382715898782ae4fff43b.jpg",
+        "answer": "Наездник / Спортсмен-конник (конкур)",
+        "hash": "a88bd1a591da71d4441d70da8daafb4fb41e47786a2f641a3695c4272d8b20fd",
+        "source": "https://commons.wikimedia.org/wiki/File:CSIO4_Linzer_Pferdefestival_2017-Thomas_Velin-Chopin_van_het_Moleneind-6116_%28cropped_4%C3%973%29.jpg"
       },
       {
-        "answer": "Иван-царевич на Сером Волке",
-        "source": "https://commons.wikimedia.org/wiki/File:Wiktor_Michajlowitsch_Wassnezow_004.jpg",
-        "id": "20b77f90b0479f5a375555c4b341d5aeaae9.jpg",
-        "hash": "66bfce44f2cd9153d8fc1c43cbe92ae922f37a0efef6a82782bc12898f94f010"
+        "id": "2c3833741f5017c423e38f8d51ba0be3d95e.jpg",
+        "answer": "Спасатель на воде",
+        "hash": "910c4c800b4f26fa0f2d91c4b58cab3c6796fcb803b323d057251b7155404455",
+        "source": "https://commons.wikimedia.org/wiki/File:Lifeguard_jumping_into_action%2C_Ocean_City%2C_June_27_%2C2007.jpg"
       },
       {
-        "answer": "Менины",
-        "source": "https://commons.wikimedia.org/wiki/File:Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
-        "id": "8b5aea3328ec3af0f37d426c5d48daca1368.jpg",
-        "hash": "4cdd81d247468366ce62d6ba0912489ee3eec38b8ccd775b3e17479079fdb168"
+        "id": "e3951b6dde5d52a84ce6bf42e7a95bcbc5f4.jpg",
+        "answer": "Пастух",
+        "hash": "7d80facd8884f262769e42a45745521623113da3488d9b0061be4e8376d215c5",
+        "source": "https://commons.wikimedia.org/wiki/File:Shepherds%2C_Chambal%2C_India.jpg"
       },
       {
-        "answer": "Подсолнухи",
-        "source": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg",
-        "id": "0f05157b7d240ec2203bcdd15553eb70f5bb.jpg",
-        "hash": "7fbd77dab7763beb3f222bcfb19434a5d1bf0bfb5da1c5b0557deb5c1fee0878"
+        "id": "184296cd63361da8ddaaeb95b0b509715b95.jpg",
+        "answer": "Диджей",
+        "hash": "be4d07ce8227890052f5b5248533179030d009a95e3f9638c5eff8847ba64a3e",
+        "source": "https://commons.wikimedia.org/wiki/File:Pete_Rock_%40_The_Brookyln_Bowl_in_2016.jpg"
       },
       {
-        "answer": "Впечатление. Восход солнца",
-        "source": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg",
-        "id": "eb9a139f22ff759df187181243f4dc3ffa7e.jpg",
-        "hash": "323304a644bdbb5acdde292d8cfb2f87d64725f7ed8503bcd49ffcbc36fd9ed2"
+        "id": "69601d31206688c1b2220c4fd1d1505d5206.jpg",
+        "answer": "Фермер",
+        "hash": "bc000ec4b9f2c232cad5f5d73635a95458a3f1ea120abb08a4dd9f83b0452b26",
+        "source": "https://commons.wikimedia.org/wiki/File:Woman_at_work%2C_Gujarat.jpg"
       },
       {
-        "answer": "Странник над морем тумана",
-        "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
-        "id": "078c700efbdfd0b8803c870fb85df22d2129.jpg",
-        "hash": "8a2fde852d5d5d5ef7b0b6b408cc63eb940f83b1199c605e9133aa0ff29cd494"
+        "id": "45f1e69287c7f6c8ea87b5dccb9a0477e498.jpg",
+        "answer": "Футбольный судья / Арбитр",
+        "hash": "21953a94dd8aec63b0715e0415e5148cf7971e5e6851f960e0416e9f2c97bfaf",
+        "source": "https://commons.wikimedia.org/wiki/File:Malang_Diedhiou.jpg"
       }
     ]
   },
@@ -2262,10 +2259,9 @@
         "source": "https://commons.wikimedia.org/wiki/File:Geikie_Plateau_Glacier.JPG"
       },
       {
-        "id": "c3650c2247d68014bc025ad7d40c74c0bdc3.jpg",
+        "id": "db5e246b293dc5a6ef3bb7c0537abeaf0c29.jpg",
         "answer": "Пещера",
-        "hash": "b7c8f5ad4a7fbeb7a9a5b719c1f29a60f66dfe7368fdbf4c166a1e83eb73884a",
-        "source": "https://commons.wikimedia.org/wiki/File:Lechuguilla_Cave_Pearlsian_Gulf.jpg"
+        "hash": "1866552bb9fa6e835f05f42b493910f11b645bf2441691f170faea57bdd1dd97"
       },
       {
         "id": "19ec5e50d3d12feb27c278268df5449cb6c9.jpg",
@@ -2292,10 +2288,9 @@
         "source": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_%28WY%2C_USA%29%2C_Old_Faithful_Geyser_--_2022_--_2599.jpg"
       },
       {
-        "id": "a5db5cf8ee423789f711061d37c4f1b35e6b.jpg",
+        "id": "14aa0b3c8ed5620913ca8a25d3d3fb4ae507.jpg",
         "answer": "Оазис",
-        "hash": "384c35ecb623e9d2847ad5719e90a286319ce4fb2dca3d3e4caf20ab05651fde",
-        "source": "https://commons.wikimedia.org/wiki/File:ISS-64_Jubba_with_Nefud_Desert%2C_Saudi_Arabia.jpg"
+        "hash": "f2d7d1adbaa4afcf60552d3e9c948a91016208fd66f0a2f557a01831ccd737e7"
       },
       {
         "id": "36b18533feb69bbf52149d1676fb8a3212a1.jpg",
@@ -2304,16 +2299,14 @@
         "source": "https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_%28165872763%29.jpeg"
       },
       {
-        "id": "3006a25d3f25b9f99265395f5daf3594d883.jpg",
+        "id": "53d2ed178c66b4bef4447ffb91d66bbbefeb.jpg",
         "answer": "Пустыня",
-        "hash": "72f15b02d2bd4ac6812bc0825894041b5b54bf8d1128151b0ac69f94717a004d",
-        "source": "https://commons.wikimedia.org/wiki/File:Namib_desert_MODIS.jpg"
+        "hash": "933a4b70cec6bab14b41526aa07b9a427c097cfbeebc6b64f58a2596355dda12"
       },
       {
-        "id": "ba7a6ca410dae1c46639545d7b8af5a55aab.jpg",
+        "id": "3c0b3cbe5f935680ab3718db5cfefdea9249.jpg",
         "answer": "Туман",
-        "hash": "9688306d77b26d2edaa5668ecc2f8f77677437425462700cdf5dba54878b2895",
-        "source": "https://commons.wikimedia.org/wiki/File:A_foggy_winter_morning.jpg"
+        "hash": "6b33cb665695bb08f310afb73047a65b652ade58517eed50929fe66deb97c4bb"
       },
       {
         "id": "3afe43453175cdc9a1616acd601a69eca8be.jpg",
@@ -2683,10 +2676,9 @@
     "name": "Космос",
     "cards": [
       {
-        "id": "59a6e1fcee95a51b359f849dd19db2e0ad97.jpg",
+        "id": "4b18cfc4351e004a0349084702475823e3c0.jpg",
         "answer": "Солнце",
-        "hash": "bbd6949b9a5b99ed199c4955601af3c91fe4e190f6924af8f26a9585ce9d1dfa",
-        "source": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg"
+        "hash": "0af5b90abb05ac3dd003ac38971f16c097a2ac6e49f0c83e3304252700601cd8"
       },
       {
         "id": "04ffef591049fca1a5861313a0486d2cf6c8.jpg",
@@ -2701,10 +2693,9 @@
         "source": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png"
       },
       {
-        "id": "d4db30e9ec4f703bae91519a136dbacde264.jpg",
+        "id": "53b143bc38379a40acaca5ce1b814ebdc5a0.jpg",
         "answer": "Венера",
-        "hash": "51b969f27dbfbc050b83f4dc87445f32024b9fb99b00dbc0e04b10ab7f769657",
-        "source": "https://commons.wikimedia.org/wiki/File:Venus_Mariner_10_true_color.png"
+        "hash": "4bbaaf6a2f8188856141461e2a069158074f11a243e516925b9e09914d07297d"
       },
       {
         "id": "41f66d5ffe1f02324063648a8193a94d38a8.jpg",
@@ -2713,22 +2704,19 @@
         "source": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png"
       },
       {
-        "id": "c627a4780cb921429e5cb247478f73327790.jpg",
+        "id": "08a0f60a492381d1906a5bd37e9a39e7525a.jpg",
         "answer": "Меркурий",
-        "hash": "1412c54eeeb5c30087535bbb91b2b23e03db42aa8b8264954994c87023043dfa",
-        "source": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg"
+        "hash": "99d532e175a7c244c8e6ccfb6e8341d72e32289a127257bad5a75a2d43870fc8"
       },
       {
-        "id": "06f02d566316b3af2ba5af826401e14d8e4e.jpg",
+        "id": "79164d1edfc75f42b22e2526da2662f1e4e7.jpg",
         "answer": "Уран",
-        "hash": "fcc125428403f681481e6388a3dd538f05ab825ba27b49e8929ea8955dfda107",
-        "source": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png"
+        "hash": "53f95e3368aa3a3c6e813fe51ba2b7a01187b78f230e5d670e1ba8d8f2ffb449"
       },
       {
-        "id": "39ad46e1b7367283f465a94c702f05e172b4.jpg",
+        "id": "3e00ae6f3caf83f6e0328b7b128dd1451630.jpg",
         "answer": "Нептун",
-        "hash": "f6fcd226a6edf8ab1c2f90fed06d63446bfbac2f71885045b49ae5ac2ca08073",
-        "source": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png"
+        "hash": "fba070a44e71afbfe9e9ef7ec2fde9092e034a4dadcf94a2f1a948c6cf3e0247"
       },
       {
         "id": "2c722b7caf459c1ac495bffbd95acd20b180.jpg",
@@ -2756,15 +2744,9 @@
       },
       {
         "id": "63caab1f61ce12999c7a78f4d0f3db9a7aab.jpg",
-        "answer": "Спутник-1",
+        "answer": "Спутник",
         "hash": "ae3313266280098428f184bf3a1cc5837a6c433f92b1b23dd8545e610a0b8f97",
         "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg"
-      },
-      {
-        "id": "37fb417d0accc994f31b254e9ba7ecb29018.jpg",
-        "answer": "Хаббл",
-        "hash": "0b5a11c9d657afa7f22aed3ac7daf786909c0d9100b4f58349a2dbd07ab0fd69",
-        "source": "https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up_2.jpg"
       },
       {
         "id": "7d5e018682d2076f83c6bd1531250e26e6f0.jpg",
@@ -2803,40 +2785,41 @@
         "source": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_1995O1.jpg"
       },
       {
-        "answer": "Туманность Ориона",
-        "source": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg",
-        "id": "74f0e3fced27a6f9317c1c9a4aaa349cdff3.jpg",
-        "hash": "ed0a9cdba083fc1f8603d9265b7f7a11cc52d36995ff29857800949dffb625c0"
-      },
-      {
-        "answer": "Галактика Андромеды",
-        "source": "https://commons.wikimedia.org/wiki/File:M31-Andromede-16-09-2023-Hamois.jpg",
-        "id": "6e095a0fa73bac1bc3022377016345bd9c35.jpg",
-        "hash": "d6135a2d1892945c9f56fe0c23a441c7e0919688c62dcd27413209fd2914e684"
-      },
-      {
         "answer": "Млечный Путь",
         "source": "https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg",
         "id": "cdb138e796232db08192974287831aa099b3.jpg",
         "hash": "fa96409bdfbeb0435f4d32e9d78a6b663736ba0f3f84ed5321770379fde0060e"
       },
       {
-        "answer": "Космический телескоп «Джеймс Уэбб»",
-        "source": "https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_3.png",
-        "id": "bc0c75f080a96971c166e69da1ad93077cf3.jpg",
-        "hash": "37d54d0aec82906372dcf453dd108cf40c6d4526ab921297451d4cc4f20283ee"
+        "id": "9cdbe7f418bf2ac8fab0ec147b7c0ed8b6ee.jpg",
+        "answer": "Телескоп",
+        "hash": "ec4ce50e6622115fa2ccd2927b48148b6f723228bb777b72aa3b36207a6c738e"
       },
       {
-        "answer": "Марсоход Curiosity / Кьюриосити",
+        "answer": "Марсоход",
         "source": "https://commons.wikimedia.org/wiki/File:Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg",
         "id": "261c7191adc28e6b12c43534c8cb0d207f3c.jpg",
         "hash": "c90e61e6016e04028cd6cd4df1ae75bd4f8db2eb29ece6583ea9634c6a6a2792"
       },
       {
-        "answer": "Туманность Конская Голова",
-        "source": "https://commons.wikimedia.org/wiki/File:Nebulosa_testa_di_cavallo_con_SPECULOOS.jpg",
-        "id": "2662b02151ba159c730042a1b15735f55f3f.jpg",
-        "hash": "8c8fbbb3750f953e05c8ee36b16dd6410db17aaf17276927f572bc94070e8df1"
+        "id": "d60acce0655c637a01a1d61a752672dd36f9.jpg",
+        "answer": "Чёрная дыра",
+        "hash": "6cd8ba22608d10ef610720f8c27deeea8d25c8f91cc993ef80e3b13b8394ff3d"
+      },
+      {
+        "id": "6f62dea26ccc559e1968acfca99c0856bdc2.jpg",
+        "answer": "Звездопад",
+        "hash": "ae39681dac687cd57370cf224f67df7c5a4c7b7d9e695c157f8b79f05c2397ba"
+      },
+      {
+        "id": "2d02358249da408eacfec5870b82368f0043.jpg",
+        "answer": "НЛО",
+        "hash": "b85db19f0756448c127b4d0e51d5e1177cbc9bbcda0362231a17323777846f4e"
+      },
+      {
+        "id": "776cbcb1a0c0d11fbef551114b07f0a0e558.jpg",
+        "answer": "Метеорит",
+        "hash": "d9e293ae2a916e0867009d63d9aa6472a95f72d402b695e1ff8ceefe440892fa"
       }
     ]
   },
@@ -2874,10 +2857,9 @@
         "source": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_on_Sydney_Harbour.jpg"
       },
       {
-        "id": "262f9f2d59b5b19abdfae3043f7cfa30b581.jpg",
+        "id": "9eaacda8c0f9f08bbfbc4f226487bb321bf4.jpg",
         "answer": "Гирлянда",
-        "hash": "c188e7bc8687afb558272d950657a8573dc69ce87b26b768fcccd2506419496e",
-        "source": "https://commons.wikimedia.org/wiki/File:Neve_a_Verona_17.01.2006_033.jpg"
+        "hash": "972117b0682098eaa137b29127a44808757629a1f285752bae0580c6a0d3ea71"
       },
       {
         "id": "35ffd3e79d46108042025c01d8a63a8941cb.jpg",
