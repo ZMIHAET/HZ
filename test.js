@@ -81,6 +81,8 @@ async function test() {
   await h.do("select", { i: 0 });
   for (let t of [0, 1]) await h.do("pick", { t, id: ps[t].st.me });
   await h.do("start");
+  assert.equal(h.st.roundSeconds, 60);
+  assert.equal(h.st.duel.total, 30);
   await wait(650);
   assert(h.st.answer);
   await h.do("ban", { i: 0 }, true);
@@ -115,7 +117,7 @@ async function test() {
     imgs.add(d.img);
     await h.do(d.n === d.total || d.n === 3 ? "pass" : "correct");
   }
-  assert.equal(imgs.size, 24);
+  assert.equal(imgs.size, 28);
   assert.equal(h.st.result.reason, "Картинки закончились");
   assert.equal(h.st.result.winner, 0);
   await wait(100);
@@ -139,7 +141,13 @@ async function test() {
   await h.do("select", { i: 2 });
   const pair = [ps[0], ps[5]];
   for (const [t, p] of pair.entries()) await h.do("pick", { t, id: p.st.me });
+  await ps[0].do("difficulty", { value: 30 }, true);
+  await h.do("difficulty", { value: 10 }, true);
+  await h.do("difficulty", { value: 45 });
   await h.do("start");
+  assert.equal(h.st.duel.left[0], 45000);
+  assert(h.st.duel.left[1] > 44000 && h.st.duel.left[1] <= 45000);
+  await h.do("difficulty", { value: 60 }, true);
   assert.deepEqual(counts(h.st), expected);
   for (const p of pair) {
     const playerId = p.st.me;
@@ -153,6 +161,7 @@ async function test() {
     const [connected] = await restored;
     p.io.reconnection(false);
     assert.equal(connected.me, playerId);
+    assert.equal(connected.roundSeconds, 45);
     assert.deepEqual(counts(connected), expected);
     assert.deepEqual(connected.picks, pair.map((x) => x.st.me));
   }
@@ -177,6 +186,17 @@ async function test() {
   assert.equal(h2.st.players.length, 14);
   console.log("Timeout and persistence OK");
   const screen = await connect("screen");
+  assert.deepEqual(h2.st.cats.slice(20), [
+    { name: "Одежда", n: 30 },
+    { name: "Достопримечательности", n: 30 },
+  ]);
+  await screen.do("deleteCategory", { i: 20 }, true);
+  await h2.do("deleteCategory", { i: 0 }, true);
+  await h2.do("deleteCategory", { i: 20, version: -1 }, true);
+  await h2.do("deleteCategory", { i: 20 });
+  assert.equal(h2.st.cats[20].name, "Достопримечательности");
+  await h2.do("deleteCategory", { i: 20 });
+  assert.deepEqual(h2.st.score, [0, 1]);
   await screen.do("create", { value: "test" }, true);
   await h2.do("teamNames", { value: ["A", "a"] }, true);
   await h2.do("teamNames", { value: ["Север", "Юг"] });
@@ -263,12 +283,19 @@ async function test() {
   await admin.do("select", { i: 0 });
   await admin.do("pick", { t: 0, id: first.st.me });
   await admin.do("pick", { t: 1, id: second.st.me });
+  const updated = once(host3, "state");
+  await admin.do("difficulty", { value: 30 });
+  assert.equal((await updated)[0].roundSeconds, 30);
   await admin.do("start");
+  await admin.do("deleteCategory", { i: 20 }, true);
+  assert.equal(admin.st.duel.left[1], 30000);
+  assert(admin.st.duel.left[0] <= 30000);
   assert(admin.st.answer);
   const version = admin.st.rev;
   await admin.do("correct");
   await admin.do("cancel", { version }, true);
   await admin.do("pause");
+  await admin.do("difficulty", { value: 45 }, true);
   await admin.do("replace", { t: 0, id: replacement.st.me });
   await first.do("cancel", {}, true);
   await admin.do("cancel");
@@ -297,6 +324,22 @@ async function test() {
     headers: { Cookie: cookie }, redirect: "manual",
   })).status, 302);
   console.log("Admin pairing, shared controls, cancel, restart and revoke OK");
+  await host3.do("ban", { i: 20 });
+  await host3.do("select", { i: 0 });
+  await host3.do("deleteCategory", { i: 1 });
+  assert.deepEqual(host3.st.board, [19, 0]);
+  assert.deepEqual(host3.st.bans, [19]);
+  assert.equal(host3.st.selected, 0);
+  await host3.do("deleteCategory", { i: 0 });
+  assert.deepEqual(host3.st.board, [18]);
+  assert.deepEqual(host3.st.bans, [18]);
+  assert.equal(host3.st.selected, null);
+  assert.equal(host3.st.undo, false);
+  await host3.do("deleteCategory", { i: 18 }, true);
+  const savedGame = JSON.parse(fs.readFileSync(path.join(dir, "game.json")));
+  assert.equal(savedGame.cats[18].name, "Своя категория");
+  assert.deepEqual(savedGame.board, [18]);
+  console.log("Category deletion, permissions, board indices and persistence OK");
 }
 const timeout = setTimeout(() => {
   server?.kill();

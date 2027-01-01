@@ -105,6 +105,26 @@
       {
         "answer": "Йемен",
         "id": "482852ed330eaf4f8dfdb86945847ddd1f19.svg"
+      },
+      {
+        "id": "4afd05527e5e3f1e12f005b62ef9b85d2ef5.svg",
+        "answer": "Швейцария",
+        "hash": "c4d0cf62630064fa67ba702ffd438789e3f9f989c3de9645df97e51e8d75123c"
+      },
+      {
+        "id": "5337628151ddc2d1072ee2f760915b543ed3.svg",
+        "answer": "Чехия",
+        "hash": "7cc66ae1dce69df8ebcadd0cd644f619589af46b2016726c5f6b501174334ac8"
+      },
+      {
+        "id": "90cc8a4b5b171a25facf72289bb20580b487.svg",
+        "answer": "ОАЭ / Объединённые Арабские Эмираты",
+        "hash": "f2ac011a4065de00a029c19b3a677539db04c4495c391d1624cabc757b485a5f"
+      },
+      {
+        "id": "994cd48f749d783556320b18bada85ccb026.svg",
+        "answer": "Ботсвана",
+        "hash": "d6346d9891f4cd8d82db0ef294ee1ddbb72aec93f928854fbf2ef93d4e311cd9"
       }
     ]
   },
@@ -240,6 +260,26 @@
         "id": "5926461550debe6c07129989be27d59c967c.jpg",
         "answer": "Дюна",
         "hash": "0185d96563abd83cc4a016b7351566444ea5d21e744261f2769f846c464eb18e"
+      },
+      {
+        "id": "fea13c9bbfa5619c594f5f0eb6cddb865172.jpg",
+        "hash": "e12c0b0e6189af0cf7c29cb715b1d0f1df74ec5d373b09d041a0c2adc58ffb6c",
+        "answer": "Назад в будущее"
+      },
+      {
+        "id": "4bec54981fd8662e01b335c5db3c349e4490.jpg",
+        "hash": "a8f8cd264670d3fce13c1c326bfaaa990b7b0974f85bed391672cb3ebf7dc6a6",
+        "answer": "Парк юрского периода"
+      },
+      {
+        "id": "f6a74bbaf1ec1acee4d53a81bf2b06f4fddd.jpg",
+        "hash": "d4095fb66b2bdb095cf34d9195d1fb7a0472da86f1a3ac5e6784300c5379835e",
+        "answer": "Побег из Шоушенка"
+      },
+      {
+        "id": "a4cd73a266ba2eaae34c6b76a8fa7e5682c9.jpg",
+        "hash": "a9ed3b304b15e905c7634950b38250c8f666ddfb0f28092b9bbc0b02c26016ae",
+        "answer": "Скала"
       }
     ]
   },
@@ -389,6 +429,30 @@
         "id": "c7b141cab4e826d537f4b8d468ab520bdc84.jpg",
         "answer": "Тейп",
         "hash": "b97e9526b99621889afe75c6b36bdc5f62a14022a1f6257175c3431f1237fa14"
+      },
+      {
+        "id": "010ba2bc272144437ee968228958dcab7afb.jpg",
+        "answer": "Влади",
+        "hash": "97b69cd4afc3039e4cec17a2d675d2483c1538b3e6b32ed448b3e13471c6e34d",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%81%D1%82%D0%B0_photo_%40katya_mozina_162_%284%29.jpg"
+      },
+      {
+        "id": "b0e03c24482e6aad4b712789217a5ebb59c6.jpg",
+        "answer": "Смоки Мо",
+        "hash": "9f7cf3e12871d8e5c9b134e0b960901b57917f272d5ffddd81d06f07305d7902",
+        "source": "https://commons.wikimedia.org/wiki/File:SmokiMo.jpg"
+      },
+      {
+        "id": "e9141f207b27d235908f3565a8d5dafbf57b.jpg",
+        "answer": "Доктор Дре",
+        "hash": "07b1a5b546581ecbbaf570a6ece327201e0450e40adc7d78841a5f37adff1d5e",
+        "source": "https://commons.wikimedia.org/wiki/File:Dr._Dre_in_2026_%28cropped%29_2.jpg"
+      },
+      {
+        "id": "d1ca6b50d22415706757e2b1b12940d73e23.jpg",
+        "answer": "Канье Уэст",
+        "hash": "72973ca6581249a0e01233bcbd8cc7af3dc729554ac42af01768cac2a3289e32",
+        "source": "https://commons.wikimedia.org/wiki/File:Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg"
       }
     ]
   },
@@ -540,6 +604,30 @@
         "id": "1acfc89c5ccaea044b5ddd0a5f49995626bf.jpg",
         "answer": "Американский футбол",
         "hash": "ba2284e831219f1345ef3f0cb652bced705ab67bef8812701efd08506f0f0b2a"
+      },
+      {
+        "id": "f655e25d66eda0193afca10668471a0b96ef.jpg",
+        "answer": "Прыжки в воду",
+        "hash": "327f5c091e16b1fd375c8a932ca88f935a4c290b2d13c9d7bf72f0d806869f33",
+        "source": "https://commons.wikimedia.org/wiki/File:Diving_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_synchronized_10_metre_platform_3.jpg"
+      },
+      {
+        "id": "a17e43074dd106028bcfd5de5f96fbe620fe.jpg",
+        "answer": "Сквош",
+        "hash": "cac88775e8558b0e9855d31e47f2dc04a08ed87199cd1719aad7c2f6d9e529a9",
+        "source": "https://commons.wikimedia.org/wiki/File:Semifinal_Squash_SM_2021.jpg"
+      },
+      {
+        "id": "5c17997b745a981156a3f3b4d54bb70f6669.jpg",
+        "answer": "Сноуборд",
+        "hash": "9741d460845008c8e1ab8eb13f44b3cd236d60bbf8061df806de7afd4d06fa3f",
+        "source": "https://commons.wikimedia.org/wiki/File:Snowboarding.jpg"
+      },
+      {
+        "id": "aa687db70436c94c9e93fd3443863f7ebf69.jpg",
+        "answer": "Тхэквондо",
+        "hash": "3ad4d7aea69742a1f37d1d689150eb118e030bb29ef42b2c8c04942d1d971599",
+        "source": "https://commons.wikimedia.org/wiki/File:Milad_Kharchegani_at_the_2016_Summer_Olympics.jpg"
       }
     ]
   },
@@ -689,6 +777,30 @@
         "id": "704d34601208d9bbf226f444639529d840fa.jpg",
         "answer": "Астана",
         "hash": "1403c3b591d8d1134f950223ffff0fa2a4aa9acd57d443084e26e55638098be4"
+      },
+      {
+        "id": "6c8317d4363e4040c533c6348eee21923aeb.jpg",
+        "answer": "Лиссабон",
+        "hash": "c69df81a9f16ee0e24885bce44d5a64e562739187145f41e223a85963255160e",
+        "source": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg"
+      },
+      {
+        "id": "fb225ca801a086db6e19c9d20b057c88317b.jpg",
+        "answer": "Куала-Лумпур",
+        "hash": "eb16025602bb752835080dffca2de2c1261a4ee05c7277f5ac5ae62ed006379e",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Twins_SE_Asia_2019_%2849171985716%29_%28cropped%29_2.jpg"
+      },
+      {
+        "id": "92a9f76b0f1e69cdd4135a325287b214807f.jpg",
+        "answer": "Торонто",
+        "hash": "345edbd7cd94e57a8d1f81d4546dad4e9c1ee18d3edee61dee57a609d17ed528",
+        "source": "https://commons.wikimedia.org/wiki/File:CN_Tower_from_Puente_de_Luz%2C_Toronto%2C_Ontario%2C_2025-08-25_01.jpg"
+      },
+      {
+        "id": "31d3c4e414cf3c95a4c98b5284f80d9d4312.jpg",
+        "answer": "Будапешт",
+        "hash": "d6a99251d453a7b5b037de8ae25ee27b20f65f6dec041d497a7d960d5ddd33ab",
+        "source": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg"
       }
     ]
   },
@@ -824,11 +936,31 @@
         "id": "96bcb7655bd696ea24c38826287097eb8dcb.jpg",
         "answer": "История игрушек",
         "hash": "b49d5583f2b00798e3a01c0782b493ce2950023259e3a497b85ef77d0c00678d"
+      },
+      {
+        "id": "871c9d704afa5f835e36b83a9785fc09a664.jpg",
+        "hash": "9d100cf11a2c6c8075356d712695e6d2cd02774ad293a15bd05a87ea8e3ccb10",
+        "answer": "Золушка"
+      },
+      {
+        "id": "54c7903e8f192bf02df4db0af1ecc8226d3f.jpg",
+        "hash": "04a1f2f66a6605585c717bdcffe37d75faf0f04c8c3418f209fe74e11aa0773c",
+        "answer": "Снежная королева"
+      },
+      {
+        "id": "04568a059348612625c2cb93090f862ee833.jpg",
+        "hash": "7f213a330cafd19200146df0e13b013fab745c2a712063111b7cf9f1bb64e804",
+        "answer": "Мадагаскар"
+      },
+      {
+        "id": "3f20653ba1ac98badb2c11609c9645ba57b8.jpg",
+        "hash": "fa1ab9b79417d3113522f07f5b0f27defbb918c7226dac085285500bf8c627df",
+        "answer": "Головоломка"
       }
     ]
   },
   {
-    "name": "Бренды",
+    "name": "Логотипы",
     "cards": [
       {
         "id": "5d64a6ec362510d4ca4589568762540689b1.svg",
@@ -985,6 +1117,30 @@
         "id": "e1a51251318c4c89a3f8cf15e5b08b079ab2.svg",
         "hash": "e0b6567e30902e83e40a08240d1e3714f1d803af6992f3e8fb3d1f18db8000c2",
         "source": "https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/steelseries.svg"
+      },
+      {
+        "id": "0c1e8e7430334f2b16319e978d1792260fad.svg",
+        "answer": "Shazam",
+        "hash": "ee032202c781893a88c98dea49cca14d3b813a3ed28ca2dd054cb6d4331446b4",
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/shazam.svg"
+      },
+      {
+        "id": "6e4b2075fcd73d044728bfb9041112bf5377.svg",
+        "answer": "GitLab",
+        "hash": "723b10fbc7a2606f87285ff5c9e300d2bd4f5b50e81d3d6d8ea7a9881747ed24",
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/gitlab.svg"
+      },
+      {
+        "id": "63b925774f1cf1cb2f2b16babb6a659de88e.svg",
+        "answer": "Reddit",
+        "hash": "40a9f2dcc5654864d75ea09648ed686565571ca18a9b27777902cc28b0043c85",
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/reddit.svg"
+      },
+      {
+        "id": "b742b22b5ea3f22ac787f8acf182bfd23ad3.svg",
+        "answer": "Discord",
+        "hash": "10d8e19cd5b81fa32a048e4e8b2a3b4a61c01c6d6d410360461c20dfadf44e35",
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/discord.svg"
       }
     ]
   },
@@ -1146,6 +1302,30 @@
         "answer": "Квокка",
         "hash": "92a2898f9cacd83d7cac9cc0f5ae20a9e4a2d845936794ea1963d17b82707928",
         "source": "https://commons.wikimedia.org/wiki/File:Setonix_brachyurus_on_Rottnest_Island_1.jpg"
+      },
+      {
+        "id": "c93848df7a6626640ecc8d14b9c030f8838d.jpg",
+        "answer": "Муравьед",
+        "hash": "8e1ca32229b8f55ba15629a41b41033c4f7e196f7528db561e4f4b1642553386",
+        "source": "https://commons.wikimedia.org/wiki/File:Myresluger2.jpg"
+      },
+      {
+        "id": "ca472f1b954789c3ba412191241c96e3bb80.jpg",
+        "answer": "Утконос",
+        "hash": "7cdf789517da5e1cff1b00b85863e5ae02b5c1da801c63d4666b693ee1a5a01b",
+        "source": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg"
+      },
+      {
+        "id": "0f1b3fbf0619a72279a1b1d6449b6ff4a625.jpg",
+        "answer": "Манул",
+        "hash": "bc7c2ca863d08d150c153cb547661ce1f78d8b3587b1003e73fa5b9254dedd19",
+        "source": "https://commons.wikimedia.org/wiki/File:Manoel.jpg"
+      },
+      {
+        "id": "1b6c288bafdb33571facc56168ba3cb420de.jpg",
+        "answer": "Каракал",
+        "hash": "9548b515816c7c614bbd753c20af33f93615f0fd85096095f23f0b11942a8f49",
+        "source": "https://commons.wikimedia.org/wiki/File:Caracal_on_the_road%2C_early_morning_in_Kgalagadi_%2836173878220%29_%28cropped%29.jpg"
       }
     ]
   },
@@ -1226,7 +1406,7 @@
       },
       {
         "id": "db9b7d56098c60e95b0d7f0b37936a18a9fd.jpg",
-        "answer": "Настольный футбол",
+        "answer": "Настольный футбол / Кикер",
         "hash": "167f949c9f814791a56a21f5221c25866258605267a2221ff741db9f9919d329",
         "source": "https://commons.wikimedia.org/wiki/File:Baby_foot_artlibre_jnl.jpg"
       },
@@ -1255,10 +1435,9 @@
         "source": "https://commons.wikimedia.org/wiki/File:A_rebuilt_Terminator_2_pinball_machine_by_Wayne_Patrick_Finn_Melbourne_Australia._38.jpg"
       },
       {
-        "id": "5bff8c7ec2a2d77f2e31d829c8cd4e2a22ac.jpg",
+        "id": "163b0891eafd7672874bd79547682e523f2b.jpg",
         "answer": "Твистер",
-        "hash": "03acc33fc557dfe909446298849133b8d62baae5e85a4bde700b23ba957b6921",
-        "source": "https://commons.wikimedia.org/wiki/File:Buzz_Cheerleaders_Twister_2006.jpg"
+        "hash": "ee217ba2f24de77ca65bce1e79e516fc502cd90fb98a467a6b7e672bc3b0921e"
       },
       {
         "id": "7f5a1336859aaa8dfd16f76b1825509e4079.jpg",
@@ -1307,6 +1486,26 @@
         "source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B3%D1%80%D0%B0_%D0%B2_%D0%BB%D0%B0%D0%BF%D1%82%D1%83.jpg",
         "id": "34a3fb540ad6c5ca44f0e8ab8c28fdcdeccf.jpg",
         "hash": "a7e7c9f2363aab19517f24660c7f85ef2cebc33becc57277d2f48f0634ad81a6"
+      },
+      {
+        "id": "599145e472aeabe04c6945ded2b11d2b6059.jpg",
+        "answer": "Мафия",
+        "hash": "e3ec7ef9cdd9f8113a3ded8020d66a839c8e9978dc3c10fff1d7f973d7ecdc9b"
+      },
+      {
+        "id": "3a9d292384a12930a4c0970e487c62696347.jpg",
+        "answer": "Counter Strike 2",
+        "hash": "88abb87491d9414980c7e3605720c5950694a1ce6f34fa95e3aa1a75a09e9836"
+      },
+      {
+        "id": "f22783ab34ddf379338249f36c7f2c10b05c.jpg",
+        "answer": "Майнкрафт",
+        "hash": "92497941a46b2c302b401cbb45cac99fcc71ca123ce72ccd3f2d8d642ebafd87"
+      },
+      {
+        "id": "af274c717adf19b1442c435838a47060b7bf.jpg",
+        "answer": "Дженга",
+        "hash": "4b2b611fa7b98ac7c27864c65ddc2279810b8ed29dcff4472260a302fa4a0c1f"
       }
     ]
   },
@@ -1468,6 +1667,30 @@
         "source": "https://commons.wikimedia.org/wiki/File:Burrito.JPG",
         "id": "68d78f40fe9b0c8c7c1c044b87ffd18aa7a7.jpg",
         "hash": "3d2ddbb2c4bfc26964e07896c7cde88beed09ef3a3b582c8e0865c35237775a6"
+      },
+      {
+        "id": "fe77f508a1c88caa93257c21fc3bab019d17.jpg",
+        "answer": "Макарон (миндальное пирожное)",
+        "hash": "1269a0e0902f78da1ba53856b3cff3636ee9c5e6634b75f0d77a10fd0b32e1bb",
+        "source": "https://commons.wikimedia.org/wiki/File:VanillaMacaron.jpg"
+      },
+      {
+        "id": "dcf5ff9b901abde527653193fd7b7701887e.jpg",
+        "answer": "Панна-котта",
+        "hash": "67f6c8d12742bfb8c70672d8dc26f551c432de59b2bef0d269521ef563915be5",
+        "source": "https://commons.wikimedia.org/wiki/File:Panna_Cotta_with_cream_and_garnish.jpg"
+      },
+      {
+        "id": "b3c06787605213716c912452cc4b33aff353.jpg",
+        "answer": "Штрудель",
+        "hash": "9b5ede3754ddf812a6bfb62d1e6b142cb27238fb7f6e2fb807bfbd44fae55b6f",
+        "source": "https://commons.wikimedia.org/wiki/File:Strudel.jpg"
+      },
+      {
+        "id": "9d08ed3a75c3f84f18db520bceab8058a19d.jpg",
+        "answer": "Шакшука",
+        "hash": "ef6d5c6c944895b548f5fddd0eb8caeb246029848cd9993b9468fb10e4648a21",
+        "source": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg"
       }
     ]
   },
@@ -1603,6 +1826,26 @@
         "id": "89d32de5249e3e68bd57bf8a6558b5553779.jpg",
         "answer": "Метод",
         "hash": "9326235d3f12cd80b1b25e30ed72354a4fa104cc7ed18b82c5f9960b1f45b34a"
+      },
+      {
+        "id": "1cf2f295272622d005f442425e66ce458b52.jpg",
+        "hash": "a9868871eabe85b2de2caa20f42e481f5b8f593e40d247f12d8d646e376495ad",
+        "answer": "Секс в большом городе"
+      },
+      {
+        "id": "5b428b9effc47af70d99571fb419e802d93d.jpg",
+        "hash": "f91c75e470bf74d049da4dab628f9ee28b62f0b23b5319491ef2f1decfdaba7c",
+        "answer": "Теория лжи / Обмани меня"
+      },
+      {
+        "id": "19b6d6b26b86bde6d72f5e94209ffa98df99.jpg",
+        "hash": "d1167b506d4d9c2e7d5bf411f1fc92e56c86bbdd62a11273c52d2f2d7b339d18",
+        "answer": "Лучше звоните Солу"
+      },
+      {
+        "id": "63ffac1efd9fc1b8f58cb76471d0c9bb1608.jpg",
+        "hash": "62235bef8956aeb54d05bd455bcb162e9e858c2dae6b7ea27fb8657b37e4c953",
+        "answer": "Ходячие мертвецы"
       }
     ]
   },
@@ -1738,6 +1981,26 @@
         "id": "86d3946e1fae6c2459c9643b0e9d763f43c9.svg",
         "answer": "Оперативное запоминающее устройство",
         "hash": "67d9ec011cd414424a3fa6f2a6f0c23f4fbd47324eb2070e29fcb9f5aa734802"
+      },
+      {
+        "id": "04086aabae1fc6e6d391ae71ca5de8e03f88.svg",
+        "answer": "Многофункциональный центр",
+        "hash": "9d15820c853b18d0efed392e747337f7ce6abf7e5ed66822d0a25374843c448d"
+      },
+      {
+        "id": "7c0d1eb0f4a5544ae5087c4e7c70ae885769.svg",
+        "answer": "Атомная электростанция",
+        "hash": "700a3ad1b67b89022f980e0d8c59c2102d3e8d316f7803e453fcda44170643d7"
+      },
+      {
+        "id": "946814878515c04a5bc5b486f0d13f657ce1.svg",
+        "answer": "Лечебная физическая культура / Лечебная физкультура",
+        "hash": "d6b8f098d4f090254a2d8d0802ae00f64511b07cf7d2741682c26317d50a5978"
+      },
+      {
+        "id": "bd72a24201cd1925fece8cde863e37a678bc.svg",
+        "answer": "Магнитно-резонансная томография",
+        "hash": "64346e0a0391dc0e8e538f2a0ae4b11d59adfbb3647a3cb85a02f9e5a5395508"
       }
     ]
   },
@@ -1896,11 +2159,35 @@
         "source": "https://commons.wikimedia.org/wiki/File:Dodge_Challenger_SRT8_%282015%29_Hirschaid-20220709-RM-120221_%28cropped%29.jpg",
         "id": "55b3e7b657d3e23d896fb3f183c640609f45.jpg",
         "hash": "7c84dd713a51809b6b9b9c1d459c42d64f8de6f046f9d30dda812a2b7b9b76e5"
+      },
+      {
+        "id": "557c92f9ead2d500cfedcf7c50d50377e1d6.jpg",
+        "answer": "Lexus",
+        "hash": "0341ec27682430304712495965712a5b0e2b1c743a210ffe98fc3dbcec2e2311",
+        "source": "https://commons.wikimedia.org/wiki/File:Lexus_LFA_001.JPG"
+      },
+      {
+        "id": "0479e8c54857956b00efcf209d481d95b0ae.jpg",
+        "answer": "Mitsubishi",
+        "hash": "b0309c8f4d382fe0861a0d515100a6c7261237c0a1b6085c092759364d04dd8e",
+        "source": "https://commons.wikimedia.org/wiki/File:2017-04-02_Mitsubishi_Lancer_Evolution_X_MR_SST_14_%282%29.jpg"
+      },
+      {
+        "id": "60200819e0f14361fb2bf23a8b5b9e7176f3.jpg",
+        "answer": "Jaguar",
+        "hash": "7dd5221644839077679caf0f3067a3c5fa7e77c0c5c922e5072f3a0918d6b206",
+        "source": "https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg"
+      },
+      {
+        "id": "45b8ba8891547b6e3657c0a1437197e97811.jpg",
+        "answer": "Aston Martin",
+        "hash": "6d0428ac25978ec963e8af5b1a25d2c93ff25bb1d3868b2b57922a9722e3401b",
+        "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB5_%28Skyfall%29.jpg"
       }
     ]
   },
   {
-    "name": "Звёзды",
+    "name": "Знаменитости",
     "cards": [
       {
         "id": "739e9afac2036e9945e3b686d3e5c6e26441.jpg",
@@ -2055,6 +2342,30 @@
         "id": "06b0ce2e97cc4799bf04c9b250f1ea3f5226.jpg",
         "answer": "Александр Гудков",
         "hash": "aa87696f9eac6d49f5486cbe5d6994a13691b70d2eb31aa3be3ad43e5a507552"
+      },
+      {
+        "id": "0a6028fdb93db78eee4b294fbc06b475801b.jpg",
+        "answer": "Райан Гослинг",
+        "hash": "5b69311bf116acf85798229a5cee366f081be0b3ecd8874308680e928cb636ba",
+        "source": "https://commons.wikimedia.org/wiki/File:GoslingBFI081223_%2822_of_30%29_%2853388157347%29_%28cropped%29.jpg"
+      },
+      {
+        "id": "6906d72d6480194f9b40a4989e34abde5340.jpg",
+        "answer": "Марго Робби",
+        "hash": "e2e1f725c8df191645a05354635ddaab0cada9ae41c800ee0be7bcafd46bcd0e",
+        "source": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere.jpg"
+      },
+      {
+        "id": "e0f5ea51b3d5bfba77cb196db5b59304f1f3.jpg",
+        "answer": "Павел Воля",
+        "hash": "9afc4d440c792732e8fe3f6de8971832d2b0ae4c6362867ebec005142a4f3120",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%B2%D0%B5%D0%BB_%D0%92%D0%BE%D0%BB%D1%8F.jpg"
+      },
+      {
+        "id": "ff34abd3b8368a7c34fcb0e8fff0d8627125.jpg",
+        "answer": "Михаил Галустян",
+        "hash": "6b3e379e4473e6829eb1325d8161a523013684ad36cafdc412507503c60fcd7a",
+        "source": "https://commons.wikimedia.org/wiki/File:Michail_Galustian_at_Army-2016_%282016-09-08%29_-_1_%28cropped%29.jpg"
       }
     ]
   },
@@ -2216,6 +2527,30 @@
         "answer": "Футбольный судья / Арбитр",
         "hash": "21953a94dd8aec63b0715e0415e5148cf7971e5e6851f960e0416e9f2c97bfaf",
         "source": "https://commons.wikimedia.org/wiki/File:Malang_Diedhiou.jpg"
+      },
+      {
+        "id": "9ccfc510919a417332927cfe58f0c5bc6808.jpg",
+        "answer": "Портной / Швея",
+        "hash": "b8cc9922cab977a69a8eb050b50b8d3a8293f5fa2470a6e3b466d1f2b5aca171",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Tailor_at_Work_%286920059143%29.jpg"
+      },
+      {
+        "id": "9a67825ef672f679811c50aef2f66389b816.jpg",
+        "answer": "Кузнец",
+        "hash": "cfb9d6927266b6139e9310875344786408b6ff6ac7c56c37e8f13700d25d6730",
+        "source": "https://commons.wikimedia.org/wiki/File:A_blacksmith_at_work.jpg"
+      },
+      {
+        "id": "897959e30e62849db60358695c6c9d75af66.jpg",
+        "answer": "Гончар",
+        "hash": "d8c1013f4da19dcb4b71fa3cfadc4ad177d84bebf18ddd87b344ff02b29ab0e6",
+        "source": "https://commons.wikimedia.org/wiki/File:Traditional_pottery_in_Nigeria_%28Ikpu_ite%29_19.jpg"
+      },
+      {
+        "id": "ccf23057e1646a65f463880a3fe364d60516.jpg",
+        "answer": "Тату-мастер",
+        "hash": "0e103ffefd9319a4c2618198d1cc7b0d639aeda07357124d346a4d4bdf88b7f0",
+        "source": "https://commons.wikimedia.org/wiki/File:Florence_Tattoo_Convention_%285158061891%29.jpg"
       }
     ]
   },
@@ -2373,6 +2708,30 @@
         "source": "https://commons.wikimedia.org/wiki/File:Delicate_Arch_LaSalle.jpg",
         "id": "4fec2427cc2f849176e1c641ad7e5668153e.jpg",
         "hash": "c79d8e4a1fae973b60d614a94a00b4537756c1a7cc60341b625697a46639a909"
+      },
+      {
+        "id": "ebe79c3aa96ff309cef9cbdc7621ded8e4a8.jpg",
+        "answer": "Мангры / Мангровый лес",
+        "hash": "cabb23435cdd944fd9d36cd28e7c737db9df7524a343745c6f19c99ed5c84fbf",
+        "source": "https://commons.wikimedia.org/wiki/File:Sonneratia_alba_-_Manado_%282%29.JPG"
+      },
+      {
+        "id": "328fd31a2950b5d0b33fb974830239e70d8c.jpg",
+        "answer": "Карстовая воронка",
+        "hash": "0ce2852f5d5c1b39998c04b74343cb98cf526d5961b650ee40625e210916bb93",
+        "source": "https://commons.wikimedia.org/wiki/File:07_Imotski_Crveno_Jezero_%281%29.jpg"
+      },
+      {
+        "id": "ee3baa0b20e8c2ca8bbdef9d942796f9bf78.jpg",
+        "answer": "Горячий источник",
+        "hash": "79f0b39f8ab50bdcc8901fcd93337da584264e88e4bebee4321455367641e6ac",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg"
+      },
+      {
+        "id": "2639c1c13bf412f04348da34c201802753d9.jpg",
+        "answer": "Фьорд",
+        "hash": "714ef3aed2b914e65a7d5ca17c6fe8dba54be244c65b08b14aa367091b68d5e1",
+        "source": "https://commons.wikimedia.org/wiki/File:Geirangerfjord_.jpg"
       }
     ]
   },
@@ -2534,6 +2893,30 @@
         "source": "https://commons.wikimedia.org/wiki/File:Lightning_simulator_questacon02.jpg",
         "id": "366c5f973ddf10a5901e6c9bb65712892012.jpg",
         "hash": "4e1db4258fb2002db8ad52f2486fc6ebe10e95ba44b9c671e1067fd8afaec95f"
+      },
+      {
+        "id": "29c9536c7242366ec7ea768335723696c676.jpg",
+        "answer": "Токарный станок",
+        "hash": "02383a92d339ab3367e2abdde9f0485640c23d41187c895dec7b596805db1848",
+        "source": "https://commons.wikimedia.org/wiki/File:HwacheonCentreLathe_460x1000.jpg"
+      },
+      {
+        "id": "cb2ca91d499b99671de915e6988452154496.jpg",
+        "answer": "Гироскоп",
+        "hash": "62512a04480301a964b69962504913f2c268c6d18d195ce40f0b518db5d0c470",
+        "source": "https://commons.wikimedia.org/wiki/File:Foucault%27s_gyroscope.jpg"
+      },
+      {
+        "id": "90e8d97a7c1d1f7f7488f2831eafe4c43771.jpg",
+        "answer": "Радиолампа / Электронная лампа",
+        "hash": "6305f51530a0749bf1ecedeff2062167a81de257d42b3639847e6604c835a6da",
+        "source": "https://commons.wikimedia.org/wiki/File:Elektronenroehren-auswahl.jpg"
+      },
+      {
+        "id": "09a086af8a4c703a5b6a62cdcce970f2073c.jpg",
+        "answer": "Микрометр",
+        "hash": "47d6c13fd1225efe5f745e555cc0c29506eaeeff7bcc8b5e6920f6a21ef61268",
+        "source": "https://commons.wikimedia.org/wiki/File:Mahr_Micromar_40A_0%E2%80%9325_mm_Micrometer.jpg"
       }
     ]
   },
@@ -2669,6 +3052,26 @@
         "id": "1aef041daaecbc58ef4839dc50c60219d1ec.jpg",
         "answer": "Евангелион",
         "hash": "7041065180034819a58ced27752eb336a417ed982ca3d6ab6431d0640c0275cb"
+      },
+      {
+        "id": "4693064c5864a25484641e7ae8f74e0886b6.jpg",
+        "hash": "c60ecc47669b7a68b0cad1910e59385508b056fb1077fe075106f34ab22d1b4c",
+        "answer": "Инициал Ди / Initial D"
+      },
+      {
+        "id": "6af7f74dd35718df4359621eade48665fe2d.jpg",
+        "hash": "bc9b2e33967748bf890b248c8ff833aabf3a6f64f3ebf2371438e2b7cf3d1a4f",
+        "answer": "Волейбол!! / Haikyuu!!"
+      },
+      {
+        "id": "2a3ee4ce50ff67b4ccd5bfc4d8ab6a741d3c.jpg",
+        "hash": "6c6b40de7912339f1c1edba2eee5345bab8feea14512c7abba2870604e809e32",
+        "answer": "Сейлор Мун"
+      },
+      {
+        "id": "a30e580beb88d93c2b5587fcab4d3edd46a0.jpg",
+        "hash": "0193a67792698afd92c21d8e7bd2ef08ad8ad08c248edef06b869444a9ee0cb1",
+        "answer": "Ночь дурака"
       }
     ]
   },
@@ -2820,6 +3223,30 @@
         "id": "776cbcb1a0c0d11fbef551114b07f0a0e558.jpg",
         "answer": "Метеорит",
         "hash": "d9e293ae2a916e0867009d63d9aa6472a95f72d402b695e1ff8ceefe440892fa"
+      },
+      {
+        "id": "1ee0588c8c0d1a515667ba7a509e89e0bb8c.jpg",
+        "answer": "Скафандр",
+        "hash": "4648062afb6c25024f09fd8c930262e91d44a2e35d6318146fc6b2a93ab3b027",
+        "source": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_cropped.jpg"
+      },
+      {
+        "id": "784b6bceeec18d0d3bbf5ef642421875d4f0.jpg",
+        "answer": "Галактика Андромеды",
+        "hash": "d6135a2d1892945c9f56fe0c23a441c7e0919688c62dcd27413209fd2914e684",
+        "source": "https://commons.wikimedia.org/wiki/File:M31-Andromede-16-09-2023-Hamois.jpg"
+      },
+      {
+        "id": "6fc0f94d957872cef997ce5f3f696f2f7e72.jpg",
+        "answer": "Туманность Конская Голова",
+        "hash": "8c8fbbb3750f953e05c8ee36b16dd6410db17aaf17276927f572bc94070e8df1",
+        "source": "https://commons.wikimedia.org/wiki/File:Nebulosa_testa_di_cavallo_con_SPECULOOS.jpg"
+      },
+      {
+        "id": "999d3ee3c5d43e8a9cafd9c8b872c2ec1335.jpg",
+        "answer": "Крабовидная туманность",
+        "hash": "864af5ed6ba98fa274beff5287c392b803867682584f775ed860841f7532427a",
+        "source": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg"
       }
     ]
   },
@@ -2980,6 +3407,393 @@
         "source": "https://commons.wikimedia.org/wiki/File:Weihnachtsstern_-_gro%C3%9F.jpg",
         "id": "1c9a59528284e52e2771d564c931d526aca7.jpg",
         "hash": "1aa3b14056da400c8ae9b953b9ef837aabb40b21928122a510b0d45d348d9178"
+      },
+      {
+        "id": "768c7224c783078062d13b77ee78e47da4a6.jpg",
+        "hash": "7e16cc11bd680c1a5a1a7c85303f7e7da7da96c149fcfb4d9430078c37590693",
+        "answer": "Рождественская ярмарка"
+      },
+      {
+        "id": "dc59d552792a027bfb7f920fe5f43bfa407c.jpg",
+        "answer": "Глинтвейн",
+        "hash": "ec879ce5bf16e06451ffe3abf481a7cd0e4764b91152e66df0f064a72b4cc7d1",
+        "source": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein_Weinnachtsmarkt_OS.JPG"
+      },
+      {
+        "id": "40618b3b261ac18ea1a735c90a2cce9d042b.jpg",
+        "hash": "89156b49dae709636496a31c80a00ddcc4524499a6c0ecb7dfe7b3e059a0a409",
+        "answer": "Адвент-календарь"
+      },
+      {
+        "id": "e6a98f6931e4a5fe54d003389a35dfd7fd59.jpg",
+        "answer": "Снежная крепость",
+        "hash": "b1a5a76849af1bea12bf1064fa66827095b26ffb4cc823a4b14e1cb10942f619",
+        "source": "https://commons.wikimedia.org/wiki/File:A_large_snow_fort_in_Grand_Rapids%2C_Michigan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Одежда",
+    "cards": [
+      {
+        "id": "e7b417da9c548e0ea1c9367a3752f125095b.jpg",
+        "answer": "Кимоно",
+        "source": "https://commons.wikimedia.org/wiki/File:Two_young_maiko_in_Seirai-in_Temple_02.jpg",
+        "hash": "525b091c0ea47d88908871eaa27ecfe7ab41c0481a393ed925b1401db31eacec"
+      },
+      {
+        "id": "891e4bf9f723e4a220fe308664fafb2e1edc.jpg",
+        "answer": "Килт",
+        "source": "https://commons.wikimedia.org/wiki/File:Kilt%26Sporran.jpg",
+        "hash": "c0f3ccd2793e1f1445957f4fa0b5ae7991abaa492e98020d31c36d7109015662"
+      },
+      {
+        "id": "0feeadde705d4381251082a58cac98e58d56.jpg",
+        "answer": "Сари",
+        "source": "https://commons.wikimedia.org/wiki/File:Sari_on_mannequin_for_demo.jpg",
+        "hash": "2c7600b7b108def7e5b00b0afc8bb6ef7b0214212da31cdeea98581722e8d76e"
+      },
+      {
+        "id": "0b764e193f1f0e83498b8e4fb6af7ec8af11.jpg",
+        "answer": "Смокинг",
+        "source": "https://commons.wikimedia.org/wiki/File:Man_wearing_black_tie.jpg",
+        "hash": "51d8fb4bb7f5a374d18bb1cb4964f4ea032ff27a80f0fb098aa3cf8adabb3b2e"
+      },
+      {
+        "id": "a99b1fc639cf32801b9c38d86caece2da3c4.jpg",
+        "hash": "ea9cc5b7c813cdbaaa087c8263c69b6c2933cff5d393a81cc6d2ecc7ec59116c",
+        "answer": "Кардиган"
+      },
+      {
+        "id": "b5632a86e06821deecb7c481a646333f353d.jpg",
+        "answer": "Худи",
+        "source": "https://commons.wikimedia.org/wiki/File:Hoodie_man.jpg",
+        "hash": "f9d3f8680c875d8f891641f666347e14502eaa30c5571ecb914a0ead07ef4eed"
+      },
+      {
+        "id": "67ae19347534661aa744030dd047c355d950.jpg",
+        "answer": "Парка",
+        "source": "https://commons.wikimedia.org/wiki/File:The_North_Face_Arctic_Swirl_Down_Parka.jpg",
+        "hash": "947187d0f399c634560613e3d2f2d6e3ae64b7b7c7e0f98854f27f1cd130def1"
+      },
+      {
+        "id": "69e72eb5fc9fd2e12d7f8b03ed861bfa3437.jpg",
+        "hash": "47259e5286a8a0db5fb9c408787c5d3f1cc889c3cbc1aa14281b94f8e7ccc494",
+        "answer": "Комбинезон"
+      },
+      {
+        "id": "a2e2fc01c024df29619be9f596d9dbb6ca0f.jpg",
+        "answer": "Жилет",
+        "source": "https://commons.wikimedia.org/wiki/File:Waistcoat.jpg",
+        "hash": "2022738b9bbde17e94a3d391a8ac21137f7845431a0f03c8f232ffb6d1bbfad8"
+      },
+      {
+        "id": "90253aea0421713360b56e39309587c4fd18.jpg",
+        "answer": "Водолазка",
+        "source": "https://commons.wikimedia.org/wiki/File:Col_roul%C3%A9%2C_port%C3%A9_pli%C3%A9.jpg",
+        "hash": "98def1a3c555e5399e5f88eac9c5bb0a3ba7d3ba4e03067bc12503c35c832dd7"
+      },
+      {
+        "id": "27be06cd2924b63985dfb511ba724f3d392a.jpg",
+        "hash": "98ec2b1acceabbfcd99c9c5fefb842e9fab6924645e5c542e02e160329bda813",
+        "answer": "Блейзер / Пиджак"
+      },
+      {
+        "id": "0694d66d3b41b2bb6c973b498facaa8e73a6.jpg",
+        "answer": "Джинсы",
+        "source": "https://commons.wikimedia.org/wiki/File:Full_Count_Denim_Fade.jpg",
+        "hash": "adad96650ab6ea81bbc2aa24d4bed1a1c6aa9bceb37ddeddd6f831993fa13ac0"
+      },
+      {
+        "id": "233fd0fea0609f9dcd3b7c771f4eb4d12e9a.jpg",
+        "answer": "Платье / Сарафан",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Woman_in_a_Red_Sundress.jpg",
+        "hash": "cafe9974787339e87568c2b74d4b0ef375674adacc424ff204c88dfb5085afec"
+      },
+      {
+        "id": "4dc37b707e10696850e1b25b25b9341abc0c.jpg",
+        "hash": "5776409d8707d8012f6830e18375197b61da80e9c584cbff309108fe835378a8",
+        "answer": "Легинсы"
+      },
+      {
+        "id": "b94633fa0323d0318cf4fc81e700c249b94a.jpg",
+        "answer": "Халат",
+        "source": "https://commons.wikimedia.org/wiki/File:Lastminute.com_hotel_room_photo_shoot_-_51_Buckingham_Gate%2C_London.jpg",
+        "hash": "d90d4e8ec25df298397d21ffe0ac3009bdf459e696a855fd0202f081e1d41978"
+      },
+      {
+        "id": "cd0c28aa41540aa4f3781593e3e3ce446cf5.jpg",
+        "answer": "Пижама",
+        "source": "https://commons.wikimedia.org/wiki/File:Two_piece_pajamas.jpg",
+        "hash": "5df99a9ab387c49721a6b78c937c7a944db162f36138fb40cc9140782c2d86a6"
+      },
+      {
+        "id": "841295cdfe766c7b9e9b4213ba51e933e7f2.jpg",
+        "answer": "Берет",
+        "source": "https://commons.wikimedia.org/wiki/File:Sven_Palmqvist_1965.jpg",
+        "hash": "3a2392406222e6188b61bc1c5b151d6dcdd6aab0e132fdf573d79469848ef4c3"
+      },
+      {
+        "id": "0ce607b44c79cdc94421599da0e375b10f64.jpg",
+        "answer": "Балаклава",
+        "source": "https://commons.wikimedia.org/wiki/File:20070102_per_erik_strandberg_balaclava_arranged.jpg",
+        "hash": "bcf5e8c238e2c0dc449a4260000b27ed96fd9baff9907a80d4547a71749e7a47"
+      },
+      {
+        "id": "747c5c997d3548804817c4e40fc87606b2c5.jpg",
+        "answer": "Шапка-ушанка",
+        "source": "https://commons.wikimedia.org/wiki/File:Gray-lambskin-ushanka-hat.jpg",
+        "hash": "eebe21e0451b3ce17b48863e50d7614b412f0ddb36339324900b7a31e16de815"
+      },
+      {
+        "id": "842d56ee15eb65ca32ff9f4e1b013bda4aa7.jpg",
+        "answer": "Бейсболка",
+        "source": "https://commons.wikimedia.org/wiki/File:Basecap_New_York_Yankees.jpg",
+        "hash": "621743fee4f64e8bfe4697fa993dd839aeb5baf67de0e39bc2a482845e212b0f"
+      },
+      {
+        "id": "11b72901a7cf77d6d2e0e2cbfb4227ea8314.jpg",
+        "answer": "Галстук-бабочка",
+        "source": "https://commons.wikimedia.org/wiki/File:Bow-tie-colour-isolated.jpg",
+        "hash": "88614b4036466d4cdcffb13c5513e62dedf1dbd782f136e5a3b30db506822f67"
+      },
+      {
+        "id": "80fcd7265694326ac3391801e81a363c7be7.jpg",
+        "answer": "Шарф",
+        "source": "https://commons.wikimedia.org/wiki/File:Alpaca_wool_scarf.JPG",
+        "hash": "8a6a08840e912ef5c47c212a6cc3963bd1ac003ac31fe6f2ae19726dd06a2d81"
+      },
+      {
+        "id": "263d4cb33e1a26c91aadff19dc6d569b2ffa.jpg",
+        "hash": "44e8763635f9310fa1fcf258e7cec1e57529016bdd04c2fa10bb368c312065b7",
+        "answer": "Варежки"
+      },
+      {
+        "id": "02d8e8d7e29a43494c09b1213c9452b69294.jpg",
+        "answer": "Подтяжки",
+        "source": "https://commons.wikimedia.org/wiki/File:Josh_Wilson_005.JPG",
+        "hash": "46f977111ef8159079548b69fdc955333822727aabcf14228afd36bcaef9a7d6"
+      },
+      {
+        "id": "4ce1e6ca769a0ae1b16236c0620ec3d8d7e2.jpg",
+        "answer": "Галстук",
+        "source": "https://commons.wikimedia.org/wiki/File:Memphis_tie_1A.JPG",
+        "hash": "3dddcba31dd8c01346184a48b9fe570c8df22c29b360f72065d7eebee05ee2d0"
+      },
+      {
+        "id": "16dc50e33d5dca3c1d8229cdadeb343fb473.jpg",
+        "answer": "Поло",
+        "source": "https://commons.wikimedia.org/wiki/File:Tennis-shirt-lacoste.jpg",
+        "hash": "424c642f19a0f7b8323dc6d4b2d1c9ddae56bf0bd6520b3e8effbc9697a5bbbc"
+      },
+      {
+        "id": "a6f09811bc0ada72b3a6a197df9035f8f515.jpg",
+        "answer": "Футболка",
+        "source": "https://commons.wikimedia.org/wiki/File:Woman_in_a_V-Neck_T-Shirt.jpg",
+        "hash": "4f25a870d98fb3c3ca71fa4d0a3ab87124e85652d8825ca547ab633354a203b0"
+      },
+      {
+        "id": "630d78f1285d00bfb4d21d1e49f79d52b2bf.jpg",
+        "answer": "Дождевик",
+        "source": "https://commons.wikimedia.org/wiki/File:David_Julian_Kirchner_%28cropped%29.jpg",
+        "hash": "428cd6aa9fa506449f2f115b4cfdedbfadd9c192d6090be0868d71ef82295f3e"
+      },
+      {
+        "id": "3fae70482e2cc7efd35a6fe7d4cb9d089615.jpg",
+        "answer": "Шляпа / Федора",
+        "source": "https://commons.wikimedia.org/wiki/File:A_fedora_hat%2C_made_by_Borsalino.jpg",
+        "hash": "c0c816d9185f801467fe2d68d055e6ae1e91d351391556d5bca26c1d23ae5932"
+      },
+      {
+        "id": "ebf94bde5c5e8e7f83368a874b87595eb8d6.jpg",
+        "answer": "Свитер",
+        "source": "https://commons.wikimedia.org/wiki/File:Selburose-sweater.jpg",
+        "hash": "049e85e9bf68597725ceda173191263953816845b594a8e93fc2a6535835ce34"
+      }
+    ]
+  },
+  {
+    "name": "Достопримечательности",
+    "cards": [
+      {
+        "id": "c915bca8dba4d2f7f88de4a96a56ebf96a7d.jpg",
+        "answer": "Эйфелева башня",
+        "source": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg",
+        "hash": "e26f8d655bc26852cff6f24a97eefd53b07bc945ad1a7379d30b750638a7cfdd"
+      },
+      {
+        "id": "b38edca3de27e76dca1feb5a124b0e488779.jpg",
+        "answer": "Колизей",
+        "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+        "hash": "d4d69e8c103ef91bd5eef1b13584f6bd27b4cf3ba26d955d69878f3281f5e228"
+      },
+      {
+        "id": "02a39d8acc53989df039c3e86ce7522f6ad9.jpg",
+        "answer": "Тадж-Махал",
+        "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_%28Edited%29.jpeg",
+        "hash": "5c648f417f661f6ef85d20002801a0cc295ba9f4aa31b0cf689b02664a4542de"
+      },
+      {
+        "id": "fa1b0dee54df490aae7ee4b6f7f1be5b7f6c.jpg",
+        "answer": "Великая Китайская стена",
+        "source": "https://commons.wikimedia.org/wiki/File:Greatwall_large.jpg",
+        "hash": "475a797ec80debc903bf56d38a9d00ddba10cc5f0bd54f157ee4a02970068443"
+      },
+      {
+        "id": "53291bedff0d8aef9153773c2f9fb337064d.jpg",
+        "answer": "Статуя Свободы",
+        "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_%28cropped%29.jpg",
+        "hash": "2238140f757c8a91b475fdf18ebee8fe872fce3a3a220ab4ca70873b38df2adf"
+      },
+      {
+        "id": "3111dfcd5da908dbfd4dba8a9d78b442de7f.jpg",
+        "answer": "Статуя Христа-Искупителя",
+        "source": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg",
+        "hash": "686711062de8e55b8f4810d8c770a5497267164cf334177fb6f8dccc66321e7c"
+      },
+      {
+        "id": "ef521bc696aa9b28522b3ede9936320dd149.jpg",
+        "answer": "Сиднейский оперный театр",
+        "source": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg",
+        "hash": "746ab69ce0e0427b0dff4f9962cf1fd5d82849ff54785adb01ca7c6152e7d416"
+      },
+      {
+        "id": "7e5b3180791f07e150e01962b6f6460552b9.jpg",
+        "answer": "Стоунхендж",
+        "source": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+        "hash": "a179d61f32cb8d886e35cf4869c1648a5710421eb64538a2d27a96441a504ab4"
+      },
+      {
+        "id": "c97fbb447f8aa72938fbc3796881d936592f.jpg",
+        "answer": "Саграда Фамилия / Храм Святого Семейства",
+        "source": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+        "hash": "269f84b69edb7dcf2cb75f2847277d013dac9e38b77b84b54e9950ac31de993d"
+      },
+      {
+        "id": "6cf7b6212b02867bc3d7b85f435834bcf582.jpg",
+        "answer": "Бурдж-Халифа",
+        "source": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+        "hash": "c634abad43e5da8abb3ec27c0181ebaf459cee23f393a54723c507968a9fa0db"
+      },
+      {
+        "id": "165b067bb55612b42b67608102c342943465.jpg",
+        "answer": "Петра / Монастырь Ад-Дэйр",
+        "source": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG",
+        "hash": "55effacb024c0d085c86e420c1a3795172dc576beb3d564b2c0649a9aa2aa9ff"
+      },
+      {
+        "id": "b4393d97f20a48699f14fe958491ada544ab.jpg",
+        "answer": "Большой сфинкс",
+        "source": "https://commons.wikimedia.org/wiki/File:Sphinx_with_the_third_pyramid.jpg",
+        "hash": "d87fc0c2fbd648ddfa35df13f1b3ee7443d5ca00d05b6688d787e3ae810c29d4"
+      },
+      {
+        "id": "ad61dd9de7145240c73cf8cda0f1b6c4efdf.jpg",
+        "answer": "Ангкор-Ват",
+        "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg",
+        "hash": "8674c093b9f1c03ff97a8de50be5af14bde1abdc72ad51707663653af810972b"
+      },
+      {
+        "id": "d8d10d5d146c02519afbeb88b2f982b67100.jpg",
+        "answer": "Гора Рашмор",
+        "source": "https://commons.wikimedia.org/wiki/File:Mount_Rushmore_detail_view_%28100MP%29.jpg",
+        "hash": "19c6c2b20cd31d1c24f9edc4af9cac004d96df59ec8ae4faf908f8218cc95718"
+      },
+      {
+        "id": "483580ece0c9db4a59cdaed4716defeb79fb.jpg",
+        "answer": "Мост Золотые Ворота",
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+        "hash": "5773adbb5f7f02ef87af35538c096b6e2612d849ab32925b77bcdc40b49c6b36"
+      },
+      {
+        "id": "bed1223ae8fddc125687595ed6cc41e4721a.jpg",
+        "answer": "Бранденбургские ворота",
+        "source": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+        "hash": "c3cc848c26fe3f12c2d2dfcb8615ff1cc66bf7ce6ca6d595e041d5ba9bc7f027"
+      },
+      {
+        "id": "82b86e81505ffe63e2ef8525e0b51cda2881.jpg",
+        "answer": "Замок Нойшванштайн",
+        "source": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_%2845_mm%29.jpg",
+        "hash": "0d2ad9a3bb2af65b31d7dce09800e2e5bd04cef248e4f25264fb1f884a648bb9"
+      },
+      {
+        "id": "5941d2dce80b87944f35158eb500d3ca9a36.jpg",
+        "answer": "Чичен-Ица / Пирамида Кукулькана",
+        "source": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+        "hash": "98e0bd0006ce73d387f1314bd2979c974f8dbad5737b9ef1afaea2ef164e6894"
+      },
+      {
+        "id": "6f8e463f68550b7d41951f44d6f7292c8340.jpg",
+        "answer": "Атомиум",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg",
+        "hash": "a15289a1aebcc955d8dd261872da9d3a9ebdf538fbd4e6d9698b36c193e55d7f"
+      },
+      {
+        "id": "5e65ea6d4f65413165a2a53f448d6805642b.jpg",
+        "answer": "Айя-София / Собор Святой Софии",
+        "source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_%28228968325%29.jpeg",
+        "hash": "0644f36efc7f9e0925f6a30154947835d7b6657f54c75fdea0c761b87fe5ff32"
+      },
+      {
+        "id": "cb5fd35cc0cdc4a8bd8ca16e08960b3e9dc5.jpg",
+        "answer": "Родина-мать зовёт!",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Motherland_Calls%2C_2019.jpg",
+        "hash": "5143d65dd0594b37fb5df770a193a71cb51f5df9cb15b7a59f510f8e48425a88"
+      },
+      {
+        "id": "eeaa3e36181c059b639f980d5dc8ab1bcb38.jpg",
+        "answer": "Си-Эн Тауэр",
+        "source": "https://commons.wikimedia.org/wiki/File:CN_Tower_from_Puente_de_Luz%2C_Toronto%2C_Ontario%2C_2025-08-25_01.jpg",
+        "hash": "a38ac700fb7c1b809d61121974aed676c2c71d46689e8ecb919ef8894302f393"
+      },
+      {
+        "id": "49d4ed9ed0e3f9b82029ca8a09a65b5bcd41.jpg",
+        "answer": "Тауэрский мост",
+        "source": "https://commons.wikimedia.org/wiki/File:Tower_Brige_Opening_2025.jpg",
+        "hash": "01cbf8a5e05797cf453cf5bf3fc86417ada3dabe3648aa3a9539f2d6a8a6b4a1"
+      },
+      {
+        "id": "d46bc7eb14b15f9c5e7d3b7d7a4b22d21c9e.jpg",
+        "answer": "Триумфальная арка",
+        "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg",
+        "hash": "5d737dedd7faae0ef5fc0b1b425ac1034110baacd3b538d43b139ad5eb08e5da"
+      },
+      {
+        "id": "e165f244559c1c296f69a4cfdcda8c1739ed.jpg",
+        "answer": "Большой Будда в Лэшане",
+        "source": "https://commons.wikimedia.org/wiki/File:Leshan_Buddha_Statue_View.JPG",
+        "hash": "1c5494b6c067f10de4919880942e4e36154fdefbd1acbd3c722bc8feb6b5f41e"
+      },
+      {
+        "id": "fe8b4f03dcad47ec8a384de3dcc2b0f7e071.jpg",
+        "answer": "Мон-Сен-Мишель",
+        "source": "https://commons.wikimedia.org/wiki/File:Mont_St_Michel_%2B_Jet%C3%A9e_par_Mar%C3%A9e_haute.JPG",
+        "hash": "d57cf13645abff676ebe66fa44b2ac421c05ff7b69c86a9eed23cdbb8ed14c4d"
+      },
+      {
+        "id": "dc8e7d5c3bc29cf32a0d221d27119f02a4e5.jpg",
+        "answer": "Спейс-Нидл",
+        "source": "https://commons.wikimedia.org/wiki/File:Space_Needle_2011-07-04.jpg",
+        "hash": "0383ebd2d952e52e294863e535b39153c63365fddb1000557b465babd618f8e9"
+      },
+      {
+        "id": "992c87cb81bd16a83ee0f6f2c4d3ff70cccb.jpg",
+        "answer": "Водопад Виктория",
+        "source": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_04.jpg",
+        "hash": "a44b7969455761211771ca903fd04320fb3cb18ce88ad160d7c8ad8d51d69ef7"
+      },
+      {
+        "id": "9abd0029217cb3099805e1601a5fb2158f69.jpg",
+        "answer": "Храм Лотоса",
+        "source": "https://commons.wikimedia.org/wiki/File:LotusDelhi.jpg",
+        "hash": "cc195afedb4b0101ef07c3fe8c61b4643faf5c027558eef51e95ec5e21c7e99a"
+      },
+      {
+        "id": "74d892720ce8766a604385fbc57727773fd8.jpg",
+        "answer": "Исаакиевский собор",
+        "source": "https://commons.wikimedia.org/wiki/File:Saint_Isaac%27s_Cathedral_in_SPB.jpeg",
+        "hash": "9031a2146f37c916d19a2dc9a2ffd47efb1b5ba300d5503d6bd0870f9563671d"
       }
     ]
   }

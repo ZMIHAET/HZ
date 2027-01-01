@@ -94,6 +94,7 @@ function demo() {
   return flags;
 }
 const fresh = () => ({
+  roundSeconds: 60,
   score: [0, 0],
   played: [],
   bans: [],
@@ -139,7 +140,9 @@ function categoryName(value, except = -1) {
 }
 // Прежние сохранения уже включают незавершённую дуэль в счётчики.
 for (const snapshot of [S.g, S.undo]) {
-  const duel = snapshot?.duel;
+  if (!snapshot) continue;
+  snapshot.roundSeconds ??= 60;
+  const duel = snapshot.duel;
   if (!duel || duel.participants) continue;
   duel.participants = [...new Set([...(duel.used || []), ...snapshot.picks].filter(Boolean))];
   for (const id of duel.participants) {
@@ -406,6 +409,38 @@ function editCard(cards, id, value, bytes, previousAnswer) {
   rev++;
   sync(false);
 }
+function deleteCategory(i) {
+  check(Number.isInteger(i) && S.cats[i] && !g.played.includes(i));
+  check(!S.board.includes(i) || S.board.length > 1,
+    "Сначала добавьте на поле другую категорию");
+  const removed = S.cats[i];
+  const previous = S;
+  const shift = (n) => n > i ? n - 1 : n;
+  const remap = (indices) => indices.filter((n) => n !== i).map(shift);
+  g = {
+    ...g,
+    bans: remap(g.bans),
+    played: remap(g.played),
+    selected: g.selected === i ? null : shift(g.selected),
+    result: g.result && { ...g.result, cat: shift(g.result.cat) },
+  };
+  S = { ...S, g, cats: S.cats.filter((_, n) => n !== i), board: remap(S.board), undo: null };
+  try {
+    save();
+  } catch (error) {
+    S = previous;
+    g = S.g;
+    throw error;
+  }
+  rev++;
+  sync(false);
+  const kept = new Set(S.cats.flatMap((cat) => cat.cards.map((card) => card.id)));
+  for (const { id } of removed.cards) {
+    if (!kept.has(id)) fs.unlink(dir + "/" + id, (error) => {
+      if (error) console.warn("Не удалось удалить фото категории", error.message);
+    });
+  }
+}
 function act(s, { op, i, id, t, value, version, bytes, previousAnswer }) {
   const d = g.duel,
     c = S.cats[i],
@@ -453,7 +488,8 @@ function act(s, { op, i, id, t, value, version, bytes, previousAnswer }) {
     return;
   }
   if (["correct", "pass", "pause", "resume", "start", "cancel", "restart",
-       "undo", "replace", "reset", "close", "ban", "pick", "select"].includes(op))
+       "undo", "replace", "reset", "close", "ban", "pick", "select", "difficulty",
+       "deleteCategory", "rename", "add", "delete", "answer"].includes(op))
     check(version === rev, "Состояние изменилось, повторите действие");
   if (op === "restart") {
     S.players = [];
@@ -516,6 +552,8 @@ function act(s, { op, i, id, t, value, version, bytes, previousAnswer }) {
     S.teamNames = next;
   } else if (op === "create") {
     S.cats.push({ name: categoryName(value), cards: [] });
+  } else if (op === "deleteCategory") {
+    return deleteCategory(i);
   } else if (op === "board") {
     check(
       Array.isArray(value) &&
@@ -562,6 +600,9 @@ function act(s, { op, i, id, t, value, version, bytes, previousAnswer }) {
   } else if (op === "close") {
     remember();
     g.result = null;
+  } else if (op === "difficulty") {
+    check(S.board.includes(g.selected) && [30, 45, 60].includes(value));
+    g.roundSeconds = value;
   } else if (op === "start") {
     check(S.board.includes(g.selected));
     const deck = S.cats[g.selected]?.cards.slice();
@@ -579,7 +620,7 @@ function act(s, { op, i, id, t, value, version, bytes, previousAnswer }) {
     g.duel = {
       deck,
       index: 0,
-      left: [60000, 60000],
+      left: [g.roundSeconds * 1000, g.roundSeconds * 1000],
       turn: g.played.length % 2,
       running: true,
       participants: g.picks.slice(),

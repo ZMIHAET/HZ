@@ -39,6 +39,14 @@ socket.on("disconnect", (reason) => {
 socket.on("state", (s) => {
   if (P && s.me && socket.auth.token) sessionStorage.hzToken = socket.auth.token;
   const linkedChanged = state?.adminLinked !== s.adminLinked;
+  const removed = H && state && s.cats.length < state.cats.length;
+  let editingDeleted = false;
+  if (removed) {
+    const name = state.cats[editIndex]?.name;
+    const index = s.cats.findIndex((c) => c.name === name);
+    editingDeleted = index < 0;
+    editIndex = editingDeleted ? Math.min(editIndex, s.cats.length - 1) : index;
+  }
   if (s.duel) banMode = false;
   if (s.duel && ["editor", "field"].includes(mode)) modal.close();
   state = s;
@@ -46,6 +54,12 @@ socket.on("state", (s) => {
   $("#network").hidden = true;
   if (P && !s.me && $("#join")) return;
   render();
+  if (removed && modal.open && mode === "field") return field();
+  if (removed && modal.open && mode === "editor") {
+    if (editingDeleted) return editor(editIndex);
+    $("#libraryCount").textContent = state.cats.length;
+    $("#category").innerHTML = categoryOptions(editIndex);
+  }
   if (mode === "teams" && modal.open) teams();
   if (mode === "qr" && linkedChanged) qr();
   if (mode === "editor" && $("#category")) refreshTitle();
@@ -108,7 +122,7 @@ function tile(c, i) {
     on = i === s.selected;
   return btn(
     "tile:" + i,
-    `<span>${e(c.name)}</span>`,
+    `<span>${c.name === "Достопримечательности" ? "Достопри&shy;мечатель&shy;ности" : e(c.name)}</span>`,
     "",
     "tile " + (done ? "done" : b ? "banned" : on ? "selected" : ""),
     !H || done,
@@ -126,6 +140,13 @@ function picker(t) {
     .join("")}</select>`;
 }
 const undo = () => btn("undo", "Отменить ход", "undo-2", "", !state.undo);
+const levels = [[60, "Лёгкий"], [45, "Средний"], [30, "Сложный"]];
+function difficultyPicker() {
+  const options = levels.map(([seconds, label]) =>
+    `<option value="${seconds}" ${state.roundSeconds === seconds ? "selected" : ""}>${label} · ${seconds} с</option>`
+  );
+  return `<label class="difficulty">Сложность<select id="difficulty">${options.join("")}</select></label>`;
+}
 function board() {
   const s = state,
     c = s.cats[s.selected],
@@ -146,7 +167,7 @@ function board() {
  <div class="arena">${score(0)}<div class="grid" style="--cols:${Math.min(5, Math.ceil(Math.sqrt(s.board.length * 1.25)), s.board.length)};--rows:${Math.ceil(s.board.length / Math.min(5, Math.ceil(Math.sqrt(s.board.length * 1.25))))}">${s.board.map((i) => tile(s.cats[i], i)).join("")}</div>${score(1)}</div>
  ${
    H && c && !banMode
-     ? `<section class="bar"><div><b class="${c.n < 20 ? "warn" : ""}">${c.n} кадр. ${c.n < 20 ? "• Меньше 20" : ""}</b><small>Начинает «${teamNames[s.played.length % 2]}»</small></div>${c.n ? "" : btn("edit", "Загрузить", "upload")}${picker(0)}${picker(1)}${btn("start", "Старт", "play", "gold", !c.n || !s.picks.every((id) => find(id)?.online))}</section>`
+     ? `<section class="bar"><div><b class="${c.n < 20 ? "warn" : ""}">${c.n} кадр. ${c.n < 20 ? "• Меньше 20" : ""}</b><small>Начинает «${teamNames[s.played.length % 2]}»</small></div>${c.n ? "" : btn("edit", "Загрузить", "upload")}${picker(0)}${picker(1)}${difficultyPicker()}${btn("start", "Старт", "play", "gold", !c.n || !s.picks.every((id) => find(id)?.online))}</section>`
      : "<footer>" +
        (banMode
          ? "Нажмите на категорию для бана или на зачёркнутую для отмены"
@@ -177,7 +198,7 @@ function match() {
     active = P && s.picks.includes(s.me);
   function timer(t) {
     const p = find(s.picks[t]);
-    return `<article class="t${t} ${d?.turn === t ? "active" : ""}"><small>${teamNames[t]} • ${s.score[t]} очк.</small><h2>${e(p?.name || r?.names[t])}${p && !p.online ? " • Нет связи" : ""}</h2><strong id="time${t}">${fmt((d || r).left[t])}</strong><progress max="60000" value="${(d || r).left[t]}"></progress>${H && d && !d.running ? picker(t) : ""}</article>`;
+    return `<article class="t${t} ${d?.turn === t ? "active" : ""}"><small>${teamNames[t]} • ${s.score[t]} очк.</small><h2>${e(p?.name || r?.names[t])}${p && !p.online ? " • Нет связи" : ""}</h2><strong id="time${t}">${fmt((d || r).left[t])}</strong><progress max="${s.roundSeconds * 1000}" value="${(d || r).left[t]}"></progress>${H && d && !d.running ? picker(t) : ""}</article>`;
   }
   const revealed = d ? d.previousAnswer : r.lastAnswer;
   const previous = revealed
@@ -295,6 +316,9 @@ function refreshChoices() {
 document.oninput = (ev) => {
   if (ev.target.id === "filter") refreshChoices();
 };
+function categoryOptions(i) {
+  return state.cats.map((x, k) => `<option value="${k}" ${i === k ? "selected" : ""}>${k + 1}. ${e(x.name)} · ${x.n} кадр.</option>`).join("");
+}
 function editor(i) {
   editIndex = i;
   let c = state.cats[i],
@@ -303,8 +327,8 @@ function editor(i) {
     "editor",
     "Редактор категорий",
     `<div class="row"><input id="newCat" maxlength="32" placeholder="Название новой категории">${btn("create", "Создать", "plus", "gold")}</div>
- <div class="row"><b>Библиотека · ${state.cats.length}</b>${btn("field", "Выбрать поле", "check")}</div>
- <select id="category">${state.cats.map((x, k) => `<option value="${k}" ${i === k ? "selected" : ""}>${k + 1}. ${e(x.name)} · ${x.n} кадр.</option>`).join("")}</select>${lock ? "<p>Категория сыграна. Редактирование доступно после начала новой игры.</p>" : `<div class="row"><input id="title" maxlength="32" value="${e(c.name)}">${btn("rename", "Сохранить название")}</div><p>Добавьте одну или несколько картинок. Проверьте ответы под ними.</p><input type="file" id="files" multiple accept="image/jpeg,image/png,image/webp"><div id="pending"></div>`}<section id="cards"></section>`,
+ <div class="row"><b>Библиотека · <span id="libraryCount">${state.cats.length}</span></b>${btn("field", "Выбрать поле", "check")}</div>
+ <select id="category">${categoryOptions(i)}</select>${lock ? "<p>Категория сыграна. Редактирование доступно после начала новой игры.</p>" : `<div class="row"><input id="title" maxlength="32" value="${e(c.name)}">${btn("rename", "Сохранить название")}${btn("deleteCategory", "Удалить категорию", "trash-2", "danger")}</div><p>Добавьте одну или несколько картинок. Проверьте ответы под ними.</p><input type="file" id="files" multiple accept="image/jpeg,image/png,image/webp"><div id="pending"></div>`}<section id="cards"></section>`,
   );
   send("cards", { i });
 }
@@ -316,7 +340,9 @@ function refreshTitle() {
 function showCards(cards) {
   const list = $("#cards");
   const locked = state.played.includes(editIndex);
-  const heading = document.createElement("h3");
+  const scrollTop = modal.scrollTop;
+  const heading = list.querySelector("h3") || document.createElement("h3");
+  if (!heading.parentNode) list.prepend(heading);
   heading.textContent = "Картинки • " + cards.length;
   const rows = cards.map(({ id, answer }) => {
     const existing = list.querySelector(`[data-card="${id}"]`);
@@ -336,7 +362,16 @@ function showCards(cards) {
       </div>`}`;
     return row;
   });
-  list.replaceChildren(heading, ...rows);
+  // Keep unchanged rows and their unsaved edits mounted.
+  const keep = new Set(rows);
+  for (const row of list.querySelectorAll(".card-edit")) {
+    if (!keep.has(row)) row.remove();
+  }
+  rows.forEach((row, i) => {
+    const current = list.children[i + 1];
+    if (current !== row) list.insertBefore(row, current || null);
+  });
+  modal.scrollTop = scrollTop;
 }
 async function jpegBytes(file) {
   const img = await createImageBitmap(file);
@@ -366,7 +401,7 @@ async function saveCard(row) {
   input.disabled = $("#category").disabled = true;
   try {
     if (file) data.bytes = await jpegBytes(file);
-    if (row.isConnected && await send("answer", data)) toast("Карточка сохранена");
+    if (row.isConnected && data.i === editIndex && await send("answer", data)) toast("Карточка сохранена");
   } catch {
     toast("Не удалось прочитать фото. Выберите JPG, PNG или WebP.");
   } finally {
@@ -390,6 +425,7 @@ async function upload() {
       let value = row.querySelector("input").value.trim();
       if (!value) throw Error("Введите ответ");
       const bytes = await jpegBytes(f);
+      if (!row.isConnected || editIndex !== i) return;
       if (!(await send("add", { i, value, bytes }))) {
         if ($("#toast").textContent.includes("уже есть")) {
           row.hidden = true;
@@ -436,6 +472,12 @@ document.onchange = (ev) => {
     qr();
   }
   if (el.id === "category" && !busy) editor(+el.value);
+  if (el.id === "difficulty") {
+    el.disabled = true;
+    return send("difficulty", { value: Number(el.value) }).then((ok) => {
+      if (!ok) render();
+    });
+  }
   if (el.dataset.pick && !el.value) return render();
   if (el.dataset.pick)
     send(state.duel ? "replace" : "pick", {
@@ -547,6 +589,15 @@ document.onclick = (ev) => {
       return editor(op === "edit" ? state.selected : editIndex);
     case "upload":
       return upload();
+    case "deleteCategory": {
+      const { name, n } = state.cats[editIndex];
+      if (state.board.length === 1 && state.board.includes(editIndex))
+        return toast("Сначала добавьте на поле другую категорию");
+      if (!confirm(`Удалить категорию «${name}» и все её карточки (${n})? Отменить удаление нельзя.`)) return;
+      return send(op, { i: editIndex }).then((ok) => {
+        if (ok) toast("Категория удалена");
+      });
+    }
     case "rename":
       return send(op, { i: editIndex, value: $("#title").value }).then((ok) => {
         if (ok) {

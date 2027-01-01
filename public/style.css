@@ -315,6 +315,31 @@ button.danger {
 .bar select {
   max-width: 26vw;
 }
+.difficulty {
+  display: grid;
+  gap: 4px;
+  color: #b7cfda;
+  font-size: 13px;
+}
+.difficulty select {
+  border-color: currentColor;
+  padding: 8px 10px;
+}
+.difficulty option {
+  background: #101b3d;
+}
+.difficulty option[value="60"],
+.difficulty select:has(option[value="60"]:checked) {
+  color: #5aec91;
+}
+.difficulty option[value="45"],
+.difficulty select:has(option[value="45"]:checked) {
+  color: #ffe35c;
+}
+.difficulty option[value="30"],
+.difficulty select:has(option[value="30"]:checked) {
+  color: #ff7070;
+}
 footer {
   font-size: 14px;
   gap: 8px;
